@@ -1,0 +1,116 @@
+{
+ "id": "italian-game",
+ "name": "Italian Game",
+ "eco": "C50-C54",
+ "color": "white",
+ "intro": "1. e4 e5 2. Nf3 Nc6 3. Bc4 - the Italian Game. You play White, aiming at f7, central expansion with c3 and d4, and sharp tactical or positional battles.",
+ "lines": [
+  {
+   "name": "Giuoco Pianissimo",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. O-O d6 6. c3 O-O",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Giuoco Pianissimo.",
+    "1...e5": "e5 responds in Italian Game, shaping the Giuoco Pianissimo.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Giuoco Pianissimo.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Giuoco Pianissimo.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Giuoco Pianissimo.",
+    "3...Bc5": "Bc5 develops and contests key squares in the Giuoco Pianissimo.",
+    "4.d3": "d3 develops and contests key squares in the Giuoco Pianissimo.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Giuoco Pianissimo.",
+    "5.O-O": "O-O develops and contests key squares in the Giuoco Pianissimo.",
+    "5...d6": "d6 develops and contests key squares in the Giuoco Pianissimo.",
+    "6.c3": "c3 develops and contests key squares in the Giuoco Pianissimo.",
+    "6...O-O": "O-O develops and contests key squares in the Giuoco Pianissimo."
+   }
+  },
+  {
+   "name": "Giuoco Piano: Main Line",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Giuoco Piano: Main Line.",
+    "1...e5": "e5 responds in Italian Game, shaping the Giuoco Piano: Main Line.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "3...Bc5": "Bc5 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "4.c3": "c3 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "5.d4": "d4 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "5...exd4": "exd4 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "6.cxd4": "cxd4 develops and contests key squares in the Giuoco Piano: Main Line.",
+    "6...Bb4+": "Bb4+ develops and contests key squares in the Giuoco Piano: Main Line.",
+    "7.Nc3": "Nc3 develops and contests key squares in the Giuoco Piano: Main Line."
+   }
+  },
+  {
+   "name": "Evans Gambit",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Evans Gambit.",
+    "1...e5": "e5 responds in Italian Game, shaping the Evans Gambit.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Evans Gambit.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Evans Gambit.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Evans Gambit.",
+    "3...Bc5": "Bc5 develops and contests key squares in the Evans Gambit.",
+    "4.b4": "b4 develops and contests key squares in the Evans Gambit.",
+    "4...Bxb4": "Bxb4 develops and contests key squares in the Evans Gambit.",
+    "5.c3": "c3 develops and contests key squares in the Evans Gambit.",
+    "5...Ba5": "Ba5 develops and contests key squares in the Evans Gambit.",
+    "6.d4": "d4 develops and contests key squares in the Evans Gambit.",
+    "6...exd4": "exd4 develops and contests key squares in the Evans Gambit.",
+    "7.O-O": "O-O develops and contests key squares in the Evans Gambit."
+   }
+  },
+  {
+   "name": "Two Knights: 4. Ng5",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. Bb5+ c6",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Two Knights: 4. Ng5.",
+    "1...e5": "e5 responds in Italian Game, shaping the Two Knights: 4. Ng5.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "4.Ng5": "Ng5 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "4...d5": "d5 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "5.exd5": "exd5 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "5...Na5": "Na5 develops and contests key squares in the Two Knights: 4. Ng5.",
+    "6.Bb5+": "Bb5+ develops and contests key squares in the Two Knights: 4. Ng5.",
+    "6...c6": "c6 develops and contests key squares in the Two Knights: 4. Ng5."
+   }
+  },
+  {
+   "name": "Two Knights: 4. d3",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. O-O",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Two Knights: 4. d3.",
+    "1...e5": "e5 responds in Italian Game, shaping the Two Knights: 4. d3.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Two Knights: 4. d3.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Two Knights: 4. d3.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Two Knights: 4. d3.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Two Knights: 4. d3.",
+    "4.d3": "d3 develops and contests key squares in the Two Knights: 4. d3.",
+    "4...Bc5": "Bc5 develops and contests key squares in the Two Knights: 4. d3.",
+    "5.c3": "c3 develops and contests key squares in the Two Knights: 4. d3.",
+    "5...d6": "d6 develops and contests key squares in the Two Knights: 4. d3.",
+    "6.O-O": "O-O develops and contests key squares in the Two Knights: 4. d3."
+   }
+  },
+  {
+   "name": "Hungarian Defense",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 d6 5. Nc3 Nf6",
+   "notes": {
+    "1.e4": "e4 opens Italian Game (White repertoire) toward Hungarian Defense.",
+    "1...e5": "e5 responds in Italian Game, shaping the Hungarian Defense.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Hungarian Defense.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Hungarian Defense.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Hungarian Defense.",
+    "3...Be7": "Be7 develops and contests key squares in the Hungarian Defense.",
+    "4.d4": "d4 develops and contests key squares in the Hungarian Defense.",
+    "4...d6": "d6 develops and contests key squares in the Hungarian Defense.",
+    "5.Nc3": "Nc3 develops and contests key squares in the Hungarian Defense.",
+    "5...Nf6": "Nf6 develops and contests key squares in the Hungarian Defense."
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "vienna-game",
+ "name": "Vienna Game",
+ "eco": "C25-C29",
+ "color": "white",
+ "intro": "1. e4 e5 2. Nc3 - the Vienna Game. You play White, supporting e4 while keeping f4 breaks or quiet positional development ready.",
+ "lines": [
+  {
+   "name": "Vienna Gambit",
+   "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Nf3 Be7",
+   "notes": {
+    "1.e4": "e4 opens Vienna Game (White repertoire) toward Vienna Gambit.",
+    "1...e5": "e5 responds in Vienna Game, shaping the Vienna Gambit.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Vienna Gambit.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Vienna Gambit.",
+    "3.f4": "f4 develops and contests key squares in the Vienna Gambit.",
+    "3...d5": "d5 develops and contests key squares in the Vienna Gambit.",
+    "4.fxe5": "fxe5 develops and contests key squares in the Vienna Gambit.",
+    "4...Nxe4": "Nxe4 develops and contests key squares in the Vienna Gambit.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Vienna Gambit.",
+    "5...Be7": "Be7 develops and contests key squares in the Vienna Gambit."
+   }
+  },
+  {
+   "name": "Max Lange Defense",
+   "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6",
+   "notes": {
+    "1.e4": "e4 opens Vienna Game (White repertoire) toward Max Lange Defense.",
+    "1...e5": "e5 responds in Vienna Game, shaping the Max Lange Defense.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Max Lange Defense.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Max Lange Defense.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Max Lange Defense.",
+    "3...Nxe4": "Nxe4 develops and contests key squares in the Max Lange Defense.",
+    "4.Qh5": "Qh5 develops and contests key squares in the Max Lange Defense.",
+    "4...Nd6": "Nd6 develops and contests key squares in the Max Lange Defense.",
+    "5.Bb3": "Bb3 develops and contests key squares in the Max Lange Defense.",
+    "5...Nc6": "Nc6 develops and contests key squares in the Max Lange Defense."
+   }
+  },
+  {
+   "name": "Classical Vienna: 2...Nc6",
+   "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1",
+   "notes": {
+    "1.e4": "e4 opens Vienna Game (White repertoire) toward Classical Vienna: 2...Nc6.",
+    "1...e5": "e5 responds in Vienna Game, shaping the Classical Vienna: 2...Nc6.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "3...Bc5": "Bc5 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "4.Qg4": "Qg4 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "4...Qf6": "Qf6 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "5.Nd5": "Nd5 develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "5...Qxf2+": "Qxf2+ develops and contests key squares in the Classical Vienna: 2...Nc6.",
+    "6.Kd1": "Kd1 develops and contests key squares in the Classical Vienna: 2...Nc6."
+   }
+  },
+  {
+   "name": "Frankenstein-Dracula Line",
+   "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Na5 5. Nge2",
+   "notes": {
+    "1.e4": "e4 opens Vienna Game (White repertoire) toward Frankenstein-Dracula Line.",
+    "1...e5": "e5 responds in Vienna Game, shaping the Frankenstein-Dracula Line.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "3.Bc4": "Bc4 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "3...Nc6": "Nc6 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "4.d3": "d3 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "4...Na5": "Na5 develops and contests key squares in the Frankenstein-Dracula Line.",
+    "5.Nge2": "Nge2 develops and contests key squares in the Frankenstein-Dracula Line."
+   }
+  }
+ ]
+}

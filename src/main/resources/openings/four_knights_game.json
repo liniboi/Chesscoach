@@ -1,0 +1,78 @@
+{
+ "id": "four-knights-game",
+ "name": "Four Knights Game",
+ "eco": "C46-C49",
+ "color": "white",
+ "intro": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 - the Four Knights Game. You play White, developing all four knights rapidly toward central squares.",
+ "lines": [
+  {
+   "name": "Spanish Four Knights",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. O-O O-O 6. d3 d6",
+   "notes": {
+    "1.e4": "e4 opens Four Knights Game (White repertoire) toward Spanish Four Knights.",
+    "1...e5": "e5 responds in Four Knights Game, shaping the Spanish Four Knights.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Spanish Four Knights.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Spanish Four Knights.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Spanish Four Knights.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Spanish Four Knights.",
+    "4.Bb5": "Bb5 develops and contests key squares in the Spanish Four Knights.",
+    "4...Bb4": "Bb4 develops and contests key squares in the Spanish Four Knights.",
+    "5.O-O": "O-O develops and contests key squares in the Spanish Four Knights.",
+    "5...O-O": "O-O develops and contests key squares in the Spanish Four Knights.",
+    "6.d3": "d3 develops and contests key squares in the Spanish Four Knights.",
+    "6...d6": "d6 develops and contests key squares in the Spanish Four Knights."
+   }
+  },
+  {
+   "name": "Scotch Four Knights",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6",
+   "notes": {
+    "1.e4": "e4 opens Four Knights Game (White repertoire) toward Scotch Four Knights.",
+    "1...e5": "e5 responds in Four Knights Game, shaping the Scotch Four Knights.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Scotch Four Knights.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Scotch Four Knights.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Scotch Four Knights.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Scotch Four Knights.",
+    "4.d4": "d4 develops and contests key squares in the Scotch Four Knights.",
+    "4...exd4": "exd4 develops and contests key squares in the Scotch Four Knights.",
+    "5.Nxd4": "Nxd4 develops and contests key squares in the Scotch Four Knights.",
+    "5...Bb4": "Bb4 develops and contests key squares in the Scotch Four Knights.",
+    "6.Nxc6": "Nxc6 develops and contests key squares in the Scotch Four Knights.",
+    "6...bxc6": "bxc6 develops and contests key squares in the Scotch Four Knights."
+   }
+  },
+  {
+   "name": "Italian Four Knights",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Bc5 5. d3 d6",
+   "notes": {
+    "1.e4": "e4 opens Four Knights Game (White repertoire) toward Italian Four Knights.",
+    "1...e5": "e5 responds in Four Knights Game, shaping the Italian Four Knights.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Italian Four Knights.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Italian Four Knights.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Italian Four Knights.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Italian Four Knights.",
+    "4.Bc4": "Bc4 develops and contests key squares in the Italian Four Knights.",
+    "4...Bc5": "Bc5 develops and contests key squares in the Italian Four Knights.",
+    "5.d3": "d3 develops and contests key squares in the Italian Four Knights.",
+    "5...d6": "d6 develops and contests key squares in the Italian Four Knights."
+   }
+  },
+  {
+   "name": "Halloween Attack",
+   "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Nxe5 Nxe5 5. d4 Nc6 6. d5",
+   "notes": {
+    "1.e4": "e4 opens Four Knights Game (White repertoire) toward Halloween Attack.",
+    "1...e5": "e5 responds in Four Knights Game, shaping the Halloween Attack.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Halloween Attack.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Halloween Attack.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Halloween Attack.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Halloween Attack.",
+    "4.Nxe5": "Nxe5 develops and contests key squares in the Halloween Attack.",
+    "4...Nxe5": "Nxe5 develops and contests key squares in the Halloween Attack.",
+    "5.d4": "d4 develops and contests key squares in the Halloween Attack.",
+    "5...Nc6": "Nc6 develops and contests key squares in the Halloween Attack.",
+    "6.d5": "d5 develops and contests key squares in the Halloween Attack."
+   }
+  }
+ ]
+}

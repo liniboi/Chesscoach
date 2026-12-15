@@ -1,0 +1,226 @@
+{
+ "id": "kings-gambit",
+ "name": "King's Gambit",
+ "eco": "C30-C39",
+ "color": "white",
+ "intro": "1. e4 e5 2. f4 - the King's Gambit. You play White. Explore the branches, read the theory notes and book arrows, then switch to Drill to be tested on your moves. Notes and lines are a compact starter set: extend them in kings_gambit.json (or add your own file to ~/.chesscoach/openings/).",
+ "lines": [
+  {
+   "name": "Kieseritzky Gambit",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Bc4 d5 7. exd5 Bd6 8. d4",
+   "notes": {
+    "1.e4": "Claim the centre and open lines for the queen and bishop. The King's Gambit proper begins on move 2.",
+    "1...e5": "Black answers symmetrically, the most classical reply.",
+    "2.f4": "The King's Gambit. White offers the f-pawn to deflect Black's e-pawn, build a big pawn centre with d4 and open the f-file for an attack. The price is a looser king; engines rate it slightly below the main openings, but it is full of practical chances.",
+    "2...exf4": "King's Gambit Accepted. Black takes the pawn. White aims for d4, Bc4 and quick development, then castles and regains the pawn.",
+    "3.Nf3": "The main move: it attacks e5-side ideas, guards h4 and g5 and prevents ...Qh4+.",
+    "3...g5": "Black defends the extra pawn by supporting f4 with ...g5. White attacks the g5 pawn with h4 or ignores it with Bc4.",
+    "4.h4": "Hits g5 at once. After 4...g4 the knight on f3 has to move.",
+    "4...g4": "Black pushes with tempo on the knight.",
+    "5.Ne5": "Kieseritzky Gambit. The knight jumps into the centre. Black's usual replies are 5...Nf6 and 5...h5.",
+    "5...Nf6": "Develops with an attack on e4.",
+    "6.Bc4": "Develops with pressure on f7 and prepares to meet ...d5 with exd5.",
+    "6...d5": "Black returns the extra pawn to open the centre, the standard counter.",
+    "7.exd5": "White accepts the pawn offer and keeps the initiative.",
+    "7...Bd6": "The bishop attacks the knight on e5.",
+    "8.d4": "White builds the centre. A lead in development and an active knight compensate for the pawn."
+   }
+  },
+  {
+   "name": "Kieseritzky: 5...h5",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 h5 6. Bc4 Rh7 7. d4 d6 8. Nd3",
+   "notes": {
+    "5...h5": "Protects the g4 pawn directly. White answers with Bc4 and d4.",
+    "6.Bc4": "Eyes f7, which is the key weakness in this line.",
+    "6...Rh7": "The typical awkward-looking defence: the rook guards f7.",
+    "7.d4": "A central break while Black's pieces are tangled up.",
+    "7...d6": "Kicks the knight on e5.",
+    "8.Nd3": "The knight retreats with a gain of time: it attacks the pawn on f4."
+   }
+  },
+  {
+   "name": "Muzio Gambit",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. O-O gxf3 6. Qxf3 Qf6 7. e5 Qxe5 8. Bxf7+ Kxf7 9. d4",
+   "notes": {
+    "4.Bc4": "Muzio Gambit set-up: White ignores the g5 pawn and aims at f7.",
+    "4...g4": "Black attacks the knight again.",
+    "5.O-O": "The Muzio sacrifice. After ...gxf3 White has a huge lead in development for a whole piece.",
+    "5...gxf3": "Black takes the piece; declining is also possible.",
+    "6.Qxf3": "The queen recaptures with threats on f4 and f7.",
+    "6...Qf6": "The best-known defence: it challenges the queen and the e5 square.",
+    "7.e5": "Hits the queen and opens the diagonal for the bishop.",
+    "7...Qxe5": "Black grabs the pawn.",
+    "8.Bxf7+": "Deflects the king and keeps the attack going.",
+    "8...Kxf7": "Forced, otherwise White simply wins f7.",
+    "9.d4": "Opens the centre. Engines prefer Black, but the attack is dangerous in practice - study this line concretely."
+   }
+  },
+  {
+   "name": "Modern Defence",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6 5. Bb5+ c6 6. dxc6 Nxc6 7. d4 Bd6 8. O-O O-O",
+   "notes": {
+    "3...d5": "Modern Defence: Black strikes at e4 at once to return the pawn and free the position.",
+    "4.exd5": "White takes the pawn.",
+    "4...Nf6": "Develops and aims to win back d5.",
+    "5.Bb5+": "A check that gains time; after ...c6 the bishop retreats with tempo on the pawn.",
+    "5...c6": "Black blocks the check and challenges d5.",
+    "6.dxc6": "White grabs another pawn to keep material.",
+    "6...Nxc6": "Black regains the pawn with a developing move.",
+    "7.d4": "White takes the centre and prepares to castle and regain the f4 pawn.",
+    "7...Bd6": "Natural development.",
+    "8.O-O": "King safe; Black has some freedom but White is comfortable.",
+    "8...O-O": "Both sides are castled; White's plan is Bxf4 and a lead in the centre."
+   }
+  },
+  {
+   "name": "Modern Defence: 4...Qxd5",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Qxd5 5. Nc3 Qa5 6. d4",
+   "notes": {
+    "4...Qxd5": "Queen recapture; White gains a tempo with Nc3.",
+    "5.Nc3": "Gains time on the queen.",
+    "5...Qa5": "The queen goes to a5, pinning the knight against the king's file.",
+    "6.d4": "White builds the centre with a lead in development."
+   }
+  },
+  {
+   "name": "Cunningham Defence",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Be7 4. Bc4 Nf6 5. e5 Ng4 6. O-O",
+   "notes": {
+    "3...Be7": "Cunningham Defence: the bishop covers h4 and can check on h4 later.",
+    "4.Bc4": "Develops and eyes f7; Black must choose between ...Nf6 and ...Bh4+.",
+    "4...Nf6": "Develops and attacks e4.",
+    "5.e5": "Gains space with tempo on the knight.",
+    "5...Ng4": "The knight jumps to g4, eyeing e5 and f2.",
+    "6.O-O": "White castles and plans d4 and Bxf4 with active play."
+   }
+  },
+  {
+   "name": "Cunningham: 4...Bh4+",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Be7 4. Bc4 Bh4+ 5. g3 fxg3 6. O-O gxh2+ 7. Kh1",
+   "notes": {
+    "4...Bh4+": "The Cunningham check: it forces the king to move or block.",
+    "5.g3": "A pawn sacrifice that opens lines against the black king.",
+    "5...fxg3": "Black takes.",
+    "6.O-O": "More material is offered for rapid development.",
+    "6...gxh2+": "Black keeps grabbing material with check.",
+    "7.Kh1": "The king steps aside. Very sharp: study this line concretely before playing it."
+   }
+  },
+  {
+   "name": "Schallopp Defence",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Qe7 5. Qe2 Ng4 6. d4",
+   "notes": {
+    "3...Nf6": "Schallopp Defence: Black attacks e4 with a developing move.",
+    "4.e5": "Kicks the knight and gains space.",
+    "4...Qe7": "Counterattacks the e5 pawn.",
+    "5.Qe2": "Defends e5 and develops the queen.",
+    "5...Ng4": "The knight goes to g4, eyeing e5.",
+    "6.d4": "Supports e5 and builds the centre."
+   }
+  },
+  {
+   "name": "Schallopp: 4...Nh5",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nh5 5. Be2 d6 6. d4",
+   "notes": {
+    "4...Nh5": "The knight goes to the edge, eyeing f4 and g3.",
+    "5.Be2": "Threatens Bxh5 and so wins time.",
+    "5...d6": "Attacks the e5 pawn.",
+    "6.d4": "Supports e5 and builds the centre."
+   }
+  },
+  {
+   "name": "Fischer Defence",
+   "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d6 4. d4 g5 5. h4 g4 6. Ng1",
+   "notes": {
+    "3...d6": "Fischer Defence: Black supports e5 and keeps ...g5 for later.",
+    "4.d4": "Takes the centre.",
+    "4...g5": "Black defends the f4 pawn.",
+    "5.h4": "Attacks the g5 pawn.",
+    "5...g4": "Black attacks the knight again.",
+    "6.Ng1": "The famous knight retreat: it keeps the piece safe and can return via e2 or c3 while the g4 and f4 pawns are targets."
+   }
+  },
+  {
+   "name": "Classical Defence",
+   "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nf6 5. d4 Bb6 6. Bd3",
+   "notes": {
+    "2...Bc5": "Classical Defence: Black develops and eyes f2 instead of taking the pawn.",
+    "3.Nf3": "Develops and attacks e5.",
+    "3...d6": "Supports e5.",
+    "4.c3": "Prepares d4 to hit the bishop and build a centre.",
+    "4...Nf6": "Develops and attacks e4.",
+    "5.d4": "Gains time on the bishop.",
+    "5...Bb6": "The bishop keeps the diagonal.",
+    "6.Bd3": "Develops, supports e4 and keeps fxe5 in reserve."
+   }
+  },
+  {
+   "name": "Classical: 3...Nf6",
+   "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 Nf6 4. Nc3 d6 5. Bc4",
+   "notes": {
+    "3...Nf6": "Black attacks e4 immediately.",
+    "4.Nc3": "Defends e4 with a developing move.",
+    "4...d6": "Supports e5.",
+    "5.Bc4": "Eyes f7; White is solid."
+   }
+  },
+  {
+   "name": "Falkbeer Countergambit",
+   "pgn": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Nf6 5. dxe4 Nxe4 6. Nf3 Bc5 7. Qe2 Qe7 8. Nc3 Nxc3 9. bxc3",
+   "notes": {
+    "2...d5": "Falkbeer Countergambit: Black counterattacks in the centre instead of accepting the pawn.",
+    "3.exd5": "White accepts the pawn.",
+    "3...e4": "Black gives up a pawn for space and a cramping pawn on e4.",
+    "4.d3": "Challenges the e4 pawn.",
+    "4...Nf6": "Develops and attacks the d5 pawn.",
+    "5.dxe4": "White takes the pawn.",
+    "5...Nxe4": "Black regains it with a centralised knight.",
+    "6.Nf3": "Develops and keeps control of d4.",
+    "6...Bc5": "The bishop eyes f2 and the g1 king.",
+    "7.Qe2": "Pins the knight on e4 to the king's file and adds pressure.",
+    "7...Qe7": "Defends the knight.",
+    "8.Nc3": "Increases the pressure on the pinned knight.",
+    "8...Nxc3": "Black removes the attacker.",
+    "9.bxc3": "White keeps an extra pawn but with a split pawn structure."
+   }
+  },
+  {
+   "name": "Falkbeer: 3...exf4",
+   "pgn": "1. e4 e5 2. f4 d5 3. exd5 exf4 4. Nf3 Nf6 5. Bb5+ c6 6. dxc6 Nxc6 7. d4",
+   "notes": {
+    "3...exf4": "Black takes on f4 instead: a sideline of the Falkbeer.",
+    "4.Nf3": "Develops and prepares to regain the pawn.",
+    "4...Nf6": "Develops and aims at d5.",
+    "5.Bb5+": "A tempo-gaining check.",
+    "5...c6": "Blocks and challenges d5.",
+    "6.dxc6": "Takes the pawn with gain.",
+    "6...Nxc6": "Regains the pawn.",
+    "7.d4": "White takes the centre."
+   }
+  },
+  {
+   "name": "2...d6",
+   "pgn": "1. e4 e5 2. f4 d6 3. Nf3 exf4 4. d4 g5 5. h4 g4 6. Ng1",
+   "notes": {
+    "2...d6": "A solid decline: Black supports e5 and keeps the option of ...exf4.",
+    "3.Nf3": "Develops and pressures e5.",
+    "3...exf4": "Often transposes to the Fischer Defence after 4.d4 g5 5.h4 g4 6.Ng1.",
+    "4.d4": "Takes the centre.",
+    "4...g5": "Defends the f4 pawn.",
+    "5.h4": "Attacks g5.",
+    "5...g4": "Attacks the knight.",
+    "6.Ng1": "The knight retreats as in the Fischer Defence."
+   }
+  },
+  {
+   "name": "2...d6: 3...Nf6",
+   "pgn": "1. e4 e5 2. f4 d6 3. Nf3 Nf6 4. Nc3 Nc6 5. Bb5",
+   "notes": {
+    "3...Nf6": "Black attacks e4.",
+    "4.Nc3": "Defends e4 while developing.",
+    "4...Nc6": "Develops and pressures e5.",
+    "5.Bb5": "Pins the knight and pressures e5 and the centre."
+   }
+  }
+ ]
+}

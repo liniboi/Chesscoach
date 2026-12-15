@@ -1,0 +1,59 @@
+{
+ "id": "dutch-defense",
+ "name": "Dutch Defense",
+ "eco": "A80-A99",
+ "color": "black",
+ "intro": "1. d4 f5 - the Dutch Defense. You play Black, fighting immediately for control of e4 and preparing kingside attack or Stonewall/Leningrad structures.",
+ "lines": [
+  {
+   "name": "Leningrad Dutch",
+   "pgn": "1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3 O-O 6. O-O d6",
+   "notes": {
+    "1.d4": "d4 opens Dutch Defense (Black repertoire) toward Leningrad Dutch.",
+    "1...f5": "f5 responds in Dutch Defense, shaping the Leningrad Dutch.",
+    "2.c4": "c4 develops and contests key squares in the Leningrad Dutch.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Leningrad Dutch.",
+    "3.g3": "g3 develops and contests key squares in the Leningrad Dutch.",
+    "3...g6": "g6 develops and contests key squares in the Leningrad Dutch.",
+    "4.Bg2": "Bg2 develops and contests key squares in the Leningrad Dutch.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Leningrad Dutch.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Leningrad Dutch.",
+    "5...O-O": "O-O develops and contests key squares in the Leningrad Dutch.",
+    "6.O-O": "O-O develops and contests key squares in the Leningrad Dutch.",
+    "6...d6": "d6 develops and contests key squares in the Leningrad Dutch."
+   }
+  },
+  {
+   "name": "Stonewall Dutch",
+   "pgn": "1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 d5 5. Nf3 c6 6. O-O Bd6",
+   "notes": {
+    "1.d4": "d4 opens Dutch Defense (Black repertoire) toward Stonewall Dutch.",
+    "1...f5": "f5 responds in Dutch Defense, shaping the Stonewall Dutch.",
+    "2.c4": "c4 develops and contests key squares in the Stonewall Dutch.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Stonewall Dutch.",
+    "3.g3": "g3 develops and contests key squares in the Stonewall Dutch.",
+    "3...e6": "e6 develops and contests key squares in the Stonewall Dutch.",
+    "4.Bg2": "Bg2 develops and contests key squares in the Stonewall Dutch.",
+    "4...d5": "d5 develops and contests key squares in the Stonewall Dutch.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Stonewall Dutch.",
+    "5...c6": "c6 develops and contests key squares in the Stonewall Dutch.",
+    "6.O-O": "O-O develops and contests key squares in the Stonewall Dutch.",
+    "6...Bd6": "Bd6 develops and contests key squares in the Stonewall Dutch."
+   }
+  },
+  {
+   "name": "Classical Dutch",
+   "pgn": "1. d4 f5 2. c4 Nf6 3. Nc3 e6 4. Nf3 Be7",
+   "notes": {
+    "1.d4": "d4 opens Dutch Defense (Black repertoire) toward Classical Dutch.",
+    "1...f5": "f5 responds in Dutch Defense, shaping the Classical Dutch.",
+    "2.c4": "c4 develops and contests key squares in the Classical Dutch.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Classical Dutch.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Classical Dutch.",
+    "3...e6": "e6 develops and contests key squares in the Classical Dutch.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Classical Dutch.",
+    "4...Be7": "Be7 develops and contests key squares in the Classical Dutch."
+   }
+  }
+ ]
+}

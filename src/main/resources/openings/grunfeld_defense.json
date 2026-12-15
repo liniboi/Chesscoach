@@ -1,0 +1,77 @@
+{
+ "id": "grunfeld-defense",
+ "name": "Grunfeld Defense",
+ "eco": "D70-D99",
+ "color": "black",
+ "intro": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 - the Grunfeld Defense. You play Black, inviting White to build a large pawn center so you can undermine it with ...c5 and piece pressure.",
+ "lines": [
+  {
+   "name": "Exchange Variation",
+   "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7",
+   "notes": {
+    "1.d4": "d4 opens Grunfeld Defense (Black repertoire) toward Exchange Variation.",
+    "1...Nf6": "Nf6 responds in Grunfeld Defense, shaping the Exchange Variation.",
+    "2.c4": "c4 develops and contests key squares in the Exchange Variation.",
+    "2...g6": "g6 develops and contests key squares in the Exchange Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Exchange Variation.",
+    "3...d5": "d5 develops and contests key squares in the Exchange Variation.",
+    "4.cxd5": "cxd5 develops and contests key squares in the Exchange Variation.",
+    "4...Nxd5": "Nxd5 develops and contests key squares in the Exchange Variation.",
+    "5.e4": "e4 develops and contests key squares in the Exchange Variation.",
+    "5...Nxc3": "Nxc3 develops and contests key squares in the Exchange Variation.",
+    "6.bxc3": "bxc3 develops and contests key squares in the Exchange Variation.",
+    "6...Bg7": "Bg7 develops and contests key squares in the Exchange Variation."
+   }
+  },
+  {
+   "name": "Russian System",
+   "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 dxc4 6. Qxc4 O-O",
+   "notes": {
+    "1.d4": "d4 opens Grunfeld Defense (Black repertoire) toward Russian System.",
+    "1...Nf6": "Nf6 responds in Grunfeld Defense, shaping the Russian System.",
+    "2.c4": "c4 develops and contests key squares in the Russian System.",
+    "2...g6": "g6 develops and contests key squares in the Russian System.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Russian System.",
+    "3...d5": "d5 develops and contests key squares in the Russian System.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Russian System.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Russian System.",
+    "5.Qb3": "Qb3 develops and contests key squares in the Russian System.",
+    "5...dxc4": "dxc4 develops and contests key squares in the Russian System.",
+    "6.Qxc4": "Qxc4 develops and contests key squares in the Russian System.",
+    "6...O-O": "O-O develops and contests key squares in the Russian System."
+   }
+  },
+  {
+   "name": "Three Knights Variation",
+   "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. e3 O-O",
+   "notes": {
+    "1.d4": "d4 opens Grunfeld Defense (Black repertoire) toward Three Knights Variation.",
+    "1...Nf6": "Nf6 responds in Grunfeld Defense, shaping the Three Knights Variation.",
+    "2.c4": "c4 develops and contests key squares in the Three Knights Variation.",
+    "2...g6": "g6 develops and contests key squares in the Three Knights Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Three Knights Variation.",
+    "3...d5": "d5 develops and contests key squares in the Three Knights Variation.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Three Knights Variation.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Three Knights Variation.",
+    "5.e3": "e3 develops and contests key squares in the Three Knights Variation.",
+    "5...O-O": "O-O develops and contests key squares in the Three Knights Variation."
+   }
+  },
+  {
+   "name": "Fianchetto Grunfeld",
+   "pgn": "1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 c6 5. cxd5 cxd5",
+   "notes": {
+    "1.d4": "d4 opens Grunfeld Defense (Black repertoire) toward Fianchetto Grunfeld.",
+    "1...Nf6": "Nf6 responds in Grunfeld Defense, shaping the Fianchetto Grunfeld.",
+    "2.c4": "c4 develops and contests key squares in the Fianchetto Grunfeld.",
+    "2...g6": "g6 develops and contests key squares in the Fianchetto Grunfeld.",
+    "3.g3": "g3 develops and contests key squares in the Fianchetto Grunfeld.",
+    "3...Bg7": "Bg7 develops and contests key squares in the Fianchetto Grunfeld.",
+    "4.Bg2": "Bg2 develops and contests key squares in the Fianchetto Grunfeld.",
+    "4...c6": "c6 develops and contests key squares in the Fianchetto Grunfeld.",
+    "5.cxd5": "cxd5 develops and contests key squares in the Fianchetto Grunfeld.",
+    "5...cxd5": "cxd5 develops and contests key squares in the Fianchetto Grunfeld."
+   }
+  }
+ ]
+}
