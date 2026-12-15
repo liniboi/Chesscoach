@@ -1,0 +1,115 @@
+{
+ "id": "queens-gambit",
+ "name": "Queen's Gambit",
+ "eco": "D06-D69",
+ "color": "white",
+ "intro": "1. d4 d5 2. c4 - the Queen's Gambit. You play White, offering a c-pawn to divert Black's d-pawn and seize central space and initiative.",
+ "lines": [
+  {
+   "name": "Queen's Gambit Declined: Orthodox",
+   "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Queen's Gambit Declined: Orthodox.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Queen's Gambit Declined: Orthodox.",
+    "2.c4": "c4 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "2...e6": "e6 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "4.Bg5": "Bg5 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "4...Be7": "Be7 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "5.e3": "e3 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "5...O-O": "O-O develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "6.Nf3": "Nf3 develops and contests key squares in the Queen's Gambit Declined: Orthodox.",
+    "6...Nbd7": "Nbd7 develops and contests key squares in the Queen's Gambit Declined: Orthodox."
+   }
+  },
+  {
+   "name": "Queen's Gambit Declined: Exchange",
+   "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Queen's Gambit Declined: Exchange.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Queen's Gambit Declined: Exchange.",
+    "2.c4": "c4 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "2...e6": "e6 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "4.cxd5": "cxd5 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "4...exd5": "exd5 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "5.Bg5": "Bg5 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "5...c6": "c6 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "6.e3": "e3 develops and contests key squares in the Queen's Gambit Declined: Exchange.",
+    "6...Be7": "Be7 develops and contests key squares in the Queen's Gambit Declined: Exchange."
+   }
+  },
+  {
+   "name": "Queen's Gambit Accepted",
+   "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Queen's Gambit Accepted.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Queen's Gambit Accepted.",
+    "2.c4": "c4 develops and contests key squares in the Queen's Gambit Accepted.",
+    "2...dxc4": "dxc4 develops and contests key squares in the Queen's Gambit Accepted.",
+    "3.Nf3": "Nf3 develops and contests key squares in the Queen's Gambit Accepted.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Queen's Gambit Accepted.",
+    "4.e3": "e3 develops and contests key squares in the Queen's Gambit Accepted.",
+    "4...e6": "e6 develops and contests key squares in the Queen's Gambit Accepted.",
+    "5.Bxc4": "Bxc4 develops and contests key squares in the Queen's Gambit Accepted.",
+    "5...c5": "c5 develops and contests key squares in the Queen's Gambit Accepted.",
+    "6.O-O": "O-O develops and contests key squares in the Queen's Gambit Accepted.",
+    "6...a6": "a6 develops and contests key squares in the Queen's Gambit Accepted."
+   }
+  },
+  {
+   "name": "Slav Defense: Main Line",
+   "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Slav Defense: Main Line.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Slav Defense: Main Line.",
+    "2.c4": "c4 develops and contests key squares in the Slav Defense: Main Line.",
+    "2...c6": "c6 develops and contests key squares in the Slav Defense: Main Line.",
+    "3.Nf3": "Nf3 develops and contests key squares in the Slav Defense: Main Line.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Slav Defense: Main Line.",
+    "4.Nc3": "Nc3 develops and contests key squares in the Slav Defense: Main Line.",
+    "4...dxc4": "dxc4 develops and contests key squares in the Slav Defense: Main Line.",
+    "5.a4": "a4 develops and contests key squares in the Slav Defense: Main Line.",
+    "5...Bf5": "Bf5 develops and contests key squares in the Slav Defense: Main Line.",
+    "6.e3": "e3 develops and contests key squares in the Slav Defense: Main Line.",
+    "6...e6": "e6 develops and contests key squares in the Slav Defense: Main Line."
+   }
+  },
+  {
+   "name": "Semi-Slav Defense",
+   "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Semi-Slav Defense.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Semi-Slav Defense.",
+    "2.c4": "c4 develops and contests key squares in the Semi-Slav Defense.",
+    "2...c6": "c6 develops and contests key squares in the Semi-Slav Defense.",
+    "3.Nf3": "Nf3 develops and contests key squares in the Semi-Slav Defense.",
+    "3...Nf6": "Nf6 develops and contests key squares in the Semi-Slav Defense.",
+    "4.Nc3": "Nc3 develops and contests key squares in the Semi-Slav Defense.",
+    "4...e6": "e6 develops and contests key squares in the Semi-Slav Defense.",
+    "5.Bg5": "Bg5 develops and contests key squares in the Semi-Slav Defense.",
+    "5...Nbd7": "Nbd7 develops and contests key squares in the Semi-Slav Defense.",
+    "6.e3": "e3 develops and contests key squares in the Semi-Slav Defense.",
+    "6...Qa5": "Qa5 develops and contests key squares in the Semi-Slav Defense."
+   }
+  },
+  {
+   "name": "Tarrasch Defense",
+   "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6",
+   "notes": {
+    "1.d4": "d4 opens Queen's Gambit (White repertoire) toward Tarrasch Defense.",
+    "1...d5": "d5 responds in Queen's Gambit, shaping the Tarrasch Defense.",
+    "2.c4": "c4 develops and contests key squares in the Tarrasch Defense.",
+    "2...e6": "e6 develops and contests key squares in the Tarrasch Defense.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Tarrasch Defense.",
+    "3...c5": "c5 develops and contests key squares in the Tarrasch Defense.",
+    "4.cxd5": "cxd5 develops and contests key squares in the Tarrasch Defense.",
+    "4...exd5": "exd5 develops and contests key squares in the Tarrasch Defense.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Tarrasch Defense.",
+    "5...Nc6": "Nc6 develops and contests key squares in the Tarrasch Defense."
+   }
+  }
+ ]
+}

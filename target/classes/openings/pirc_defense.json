@@ -1,0 +1,59 @@
+{
+ "id": "pirc-defense",
+ "name": "Pirc Defense",
+ "eco": "B07-B09",
+ "color": "black",
+ "intro": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 - the Pirc Defense. You play Black, fianchettoing kingside and aiming to counterattack White's central pawns.",
+ "lines": [
+  {
+   "name": "Classical Pirc",
+   "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be2 O-O 6. O-O",
+   "notes": {
+    "1.e4": "e4 opens Pirc Defense (Black repertoire) toward Classical Pirc.",
+    "1...d6": "d6 responds in Pirc Defense, shaping the Classical Pirc.",
+    "2.d4": "d4 develops and contests key squares in the Classical Pirc.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Classical Pirc.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Classical Pirc.",
+    "3...g6": "g6 develops and contests key squares in the Classical Pirc.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Classical Pirc.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Classical Pirc.",
+    "5.Be2": "Be2 develops and contests key squares in the Classical Pirc.",
+    "5...O-O": "O-O develops and contests key squares in the Classical Pirc.",
+    "6.O-O": "O-O develops and contests key squares in the Classical Pirc."
+   }
+  },
+  {
+   "name": "Austrian Attack",
+   "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 O-O",
+   "notes": {
+    "1.e4": "e4 opens Pirc Defense (Black repertoire) toward Austrian Attack.",
+    "1...d6": "d6 responds in Pirc Defense, shaping the Austrian Attack.",
+    "2.d4": "d4 develops and contests key squares in the Austrian Attack.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Austrian Attack.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Austrian Attack.",
+    "3...g6": "g6 develops and contests key squares in the Austrian Attack.",
+    "4.f4": "f4 develops and contests key squares in the Austrian Attack.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Austrian Attack.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Austrian Attack.",
+    "5...O-O": "O-O develops and contests key squares in the Austrian Attack."
+   }
+  },
+  {
+   "name": "150 Attack",
+   "pgn": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 c6 6. f3",
+   "notes": {
+    "1.e4": "e4 opens Pirc Defense (Black repertoire) toward 150 Attack.",
+    "1...d6": "d6 responds in Pirc Defense, shaping the 150 Attack.",
+    "2.d4": "d4 develops and contests key squares in the 150 Attack.",
+    "2...Nf6": "Nf6 develops and contests key squares in the 150 Attack.",
+    "3.Nc3": "Nc3 develops and contests key squares in the 150 Attack.",
+    "3...g6": "g6 develops and contests key squares in the 150 Attack.",
+    "4.Be3": "Be3 develops and contests key squares in the 150 Attack.",
+    "4...Bg7": "Bg7 develops and contests key squares in the 150 Attack.",
+    "5.Qd2": "Qd2 develops and contests key squares in the 150 Attack.",
+    "5...c6": "c6 develops and contests key squares in the 150 Attack.",
+    "6.f3": "f3 develops and contests key squares in the 150 Attack."
+   }
+  }
+ ]
+}

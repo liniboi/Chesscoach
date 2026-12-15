@@ -1,0 +1,115 @@
+{
+ "id": "sicilian-defense",
+ "name": "Sicilian Defense",
+ "eco": "B20-B99",
+ "color": "black",
+ "intro": "1. e4 c5 - the Sicilian Defense. You play Black, fighting asymmetrically for the center and creating counterplay along the c-file and queenside.",
+ "lines": [
+  {
+   "name": "Najdorf Variation",
+   "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Najdorf Variation.",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Najdorf Variation.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Najdorf Variation.",
+    "2...d6": "d6 develops and contests key squares in the Najdorf Variation.",
+    "3.d4": "d4 develops and contests key squares in the Najdorf Variation.",
+    "3...cxd4": "cxd4 develops and contests key squares in the Najdorf Variation.",
+    "4.Nxd4": "Nxd4 develops and contests key squares in the Najdorf Variation.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Najdorf Variation.",
+    "5.Nc3": "Nc3 develops and contests key squares in the Najdorf Variation.",
+    "5...a6": "a6 develops and contests key squares in the Najdorf Variation.",
+    "6.Be3": "Be3 develops and contests key squares in the Najdorf Variation.",
+    "6...e5": "e5 develops and contests key squares in the Najdorf Variation."
+   }
+  },
+  {
+   "name": "Dragon Variation",
+   "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Dragon Variation.",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Dragon Variation.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Dragon Variation.",
+    "2...d6": "d6 develops and contests key squares in the Dragon Variation.",
+    "3.d4": "d4 develops and contests key squares in the Dragon Variation.",
+    "3...cxd4": "cxd4 develops and contests key squares in the Dragon Variation.",
+    "4.Nxd4": "Nxd4 develops and contests key squares in the Dragon Variation.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Dragon Variation.",
+    "5.Nc3": "Nc3 develops and contests key squares in the Dragon Variation.",
+    "5...g6": "g6 develops and contests key squares in the Dragon Variation.",
+    "6.Be3": "Be3 develops and contests key squares in the Dragon Variation.",
+    "6...Bg7": "Bg7 develops and contests key squares in the Dragon Variation.",
+    "7.f3": "f3 develops and contests key squares in the Dragon Variation.",
+    "7...O-O": "O-O develops and contests key squares in the Dragon Variation."
+   }
+  },
+  {
+   "name": "Classical Sicilian",
+   "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bg5 e6",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Classical Sicilian.",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Classical Sicilian.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Classical Sicilian.",
+    "2...d6": "d6 develops and contests key squares in the Classical Sicilian.",
+    "3.d4": "d4 develops and contests key squares in the Classical Sicilian.",
+    "3...cxd4": "cxd4 develops and contests key squares in the Classical Sicilian.",
+    "4.Nxd4": "Nxd4 develops and contests key squares in the Classical Sicilian.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Classical Sicilian.",
+    "5.Nc3": "Nc3 develops and contests key squares in the Classical Sicilian.",
+    "5...Nc6": "Nc6 develops and contests key squares in the Classical Sicilian.",
+    "6.Bg5": "Bg5 develops and contests key squares in the Classical Sicilian.",
+    "6...e6": "e6 develops and contests key squares in the Classical Sicilian."
+   }
+  },
+  {
+   "name": "Scheveningen Structure",
+   "pgn": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. Be2 a6",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Scheveningen Structure.",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Scheveningen Structure.",
+    "2.Nf3": "Nf3 develops and contests key squares in the Scheveningen Structure.",
+    "2...d6": "d6 develops and contests key squares in the Scheveningen Structure.",
+    "3.d4": "d4 develops and contests key squares in the Scheveningen Structure.",
+    "3...cxd4": "cxd4 develops and contests key squares in the Scheveningen Structure.",
+    "4.Nxd4": "Nxd4 develops and contests key squares in the Scheveningen Structure.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Scheveningen Structure.",
+    "5.Nc3": "Nc3 develops and contests key squares in the Scheveningen Structure.",
+    "5...e6": "e6 develops and contests key squares in the Scheveningen Structure.",
+    "6.Be2": "Be2 develops and contests key squares in the Scheveningen Structure.",
+    "6...a6": "a6 develops and contests key squares in the Scheveningen Structure."
+   }
+  },
+  {
+   "name": "Alapin Variation (2. c3)",
+   "pgn": "1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Alapin Variation (2. c3).",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Alapin Variation (2. c3).",
+    "2.c3": "c3 develops and contests key squares in the Alapin Variation (2. c3).",
+    "2...Nf6": "Nf6 develops and contests key squares in the Alapin Variation (2. c3).",
+    "3.e5": "e5 develops and contests key squares in the Alapin Variation (2. c3).",
+    "3...Nd5": "Nd5 develops and contests key squares in the Alapin Variation (2. c3).",
+    "4.d4": "d4 develops and contests key squares in the Alapin Variation (2. c3).",
+    "4...cxd4": "cxd4 develops and contests key squares in the Alapin Variation (2. c3).",
+    "5.Nf3": "Nf3 develops and contests key squares in the Alapin Variation (2. c3).",
+    "5...Nc6": "Nc6 develops and contests key squares in the Alapin Variation (2. c3)."
+   }
+  },
+  {
+   "name": "Closed Sicilian (2. Nc3)",
+   "pgn": "1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6",
+   "notes": {
+    "1.e4": "e4 opens Sicilian Defense (Black repertoire) toward Closed Sicilian (2. Nc3).",
+    "1...c5": "c5 responds in Sicilian Defense, shaping the Closed Sicilian (2. Nc3).",
+    "2.Nc3": "Nc3 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "2...Nc6": "Nc6 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "3.g3": "g3 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "3...g6": "g6 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "4.Bg2": "Bg2 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "4...Bg7": "Bg7 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "5.d3": "d3 develops and contests key squares in the Closed Sicilian (2. Nc3).",
+    "5...d6": "d6 develops and contests key squares in the Closed Sicilian (2. Nc3)."
+   }
+  }
+ ]
+}

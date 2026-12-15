@@ -1,0 +1,95 @@
+{
+ "id": "nimzo-indian-defense",
+ "name": "Nimzo-Indian Defense",
+ "eco": "E20-E59",
+ "color": "black",
+ "intro": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 - the Nimzo-Indian Defense. You play Black, pinning White's knight to restrain e4 and create structural imbalances.",
+ "lines": [
+  {
+   "name": "Rubinstein Variation",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5",
+   "notes": {
+    "1.d4": "d4 opens Nimzo-Indian Defense (Black repertoire) toward Rubinstein Variation.",
+    "1...Nf6": "Nf6 responds in Nimzo-Indian Defense, shaping the Rubinstein Variation.",
+    "2.c4": "c4 develops and contests key squares in the Rubinstein Variation.",
+    "2...e6": "e6 develops and contests key squares in the Rubinstein Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Rubinstein Variation.",
+    "3...Bb4": "Bb4 develops and contests key squares in the Rubinstein Variation.",
+    "4.e3": "e3 develops and contests key squares in the Rubinstein Variation.",
+    "4...O-O": "O-O develops and contests key squares in the Rubinstein Variation.",
+    "5.Bd3": "Bd3 develops and contests key squares in the Rubinstein Variation.",
+    "5...d5": "d5 develops and contests key squares in the Rubinstein Variation.",
+    "6.Nf3": "Nf3 develops and contests key squares in the Rubinstein Variation.",
+    "6...c5": "c5 develops and contests key squares in the Rubinstein Variation."
+   }
+  },
+  {
+   "name": "Classical Variation",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 O-O 5. a3 Bxc3+ 6. Qxc3",
+   "notes": {
+    "1.d4": "d4 opens Nimzo-Indian Defense (Black repertoire) toward Classical Variation.",
+    "1...Nf6": "Nf6 responds in Nimzo-Indian Defense, shaping the Classical Variation.",
+    "2.c4": "c4 develops and contests key squares in the Classical Variation.",
+    "2...e6": "e6 develops and contests key squares in the Classical Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Classical Variation.",
+    "3...Bb4": "Bb4 develops and contests key squares in the Classical Variation.",
+    "4.Qc2": "Qc2 develops and contests key squares in the Classical Variation.",
+    "4...O-O": "O-O develops and contests key squares in the Classical Variation.",
+    "5.a3": "a3 develops and contests key squares in the Classical Variation.",
+    "5...Bxc3+": "Bxc3+ develops and contests key squares in the Classical Variation.",
+    "6.Qxc3": "Qxc3 develops and contests key squares in the Classical Variation."
+   }
+  },
+  {
+   "name": "Samisch Variation",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 Bxc3+ 5. bxc3 c5 6. f3",
+   "notes": {
+    "1.d4": "d4 opens Nimzo-Indian Defense (Black repertoire) toward Samisch Variation.",
+    "1...Nf6": "Nf6 responds in Nimzo-Indian Defense, shaping the Samisch Variation.",
+    "2.c4": "c4 develops and contests key squares in the Samisch Variation.",
+    "2...e6": "e6 develops and contests key squares in the Samisch Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Samisch Variation.",
+    "3...Bb4": "Bb4 develops and contests key squares in the Samisch Variation.",
+    "4.a3": "a3 develops and contests key squares in the Samisch Variation.",
+    "4...Bxc3+": "Bxc3+ develops and contests key squares in the Samisch Variation.",
+    "5.bxc3": "bxc3 develops and contests key squares in the Samisch Variation.",
+    "5...c5": "c5 develops and contests key squares in the Samisch Variation.",
+    "6.f3": "f3 develops and contests key squares in the Samisch Variation."
+   }
+  },
+  {
+   "name": "Four Knights Nimzo",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 O-O 5. e3 d5",
+   "notes": {
+    "1.d4": "d4 opens Nimzo-Indian Defense (Black repertoire) toward Four Knights Nimzo.",
+    "1...Nf6": "Nf6 responds in Nimzo-Indian Defense, shaping the Four Knights Nimzo.",
+    "2.c4": "c4 develops and contests key squares in the Four Knights Nimzo.",
+    "2...e6": "e6 develops and contests key squares in the Four Knights Nimzo.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Four Knights Nimzo.",
+    "3...Bb4": "Bb4 develops and contests key squares in the Four Knights Nimzo.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Four Knights Nimzo.",
+    "4...O-O": "O-O develops and contests key squares in the Four Knights Nimzo.",
+    "5.e3": "e3 develops and contests key squares in the Four Knights Nimzo.",
+    "5...d5": "d5 develops and contests key squares in the Four Knights Nimzo."
+   }
+  },
+  {
+   "name": "Hubner Variation",
+   "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. e3 Nc6 6. Bd3 Bxc3+",
+   "notes": {
+    "1.d4": "d4 opens Nimzo-Indian Defense (Black repertoire) toward Hubner Variation.",
+    "1...Nf6": "Nf6 responds in Nimzo-Indian Defense, shaping the Hubner Variation.",
+    "2.c4": "c4 develops and contests key squares in the Hubner Variation.",
+    "2...e6": "e6 develops and contests key squares in the Hubner Variation.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Hubner Variation.",
+    "3...Bb4": "Bb4 develops and contests key squares in the Hubner Variation.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Hubner Variation.",
+    "4...c5": "c5 develops and contests key squares in the Hubner Variation.",
+    "5.e3": "e3 develops and contests key squares in the Hubner Variation.",
+    "5...Nc6": "Nc6 develops and contests key squares in the Hubner Variation.",
+    "6.Bd3": "Bd3 develops and contests key squares in the Hubner Variation.",
+    "6...Bxc3+": "Bxc3+ develops and contests key squares in the Hubner Variation."
+   }
+  }
+ ]
+}

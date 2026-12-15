@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "pawn_opposition_win",
+    "category": "Pawn Endgames",
+    "title": "Direct Opposition & Key Squares",
+    "fen": "8/4k3/8/8/4K3/4P3/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Lead with your king ahead of the pawn to seize the key squares (d5, e5, f5). Force the defending king to yield the opposition and step aside.",
+    "hintText": "Advance your king to d5, e5, or f5 to claim the 5th-rank key squares before pushing the e-pawn.",
+    "keySquares": [
+      "d5",
+      "e5",
+      "f5"
+    ]
+  },
+  {
+    "id": "pawn_opposition_draw",
+    "category": "Pawn Endgames",
+    "title": "Holding Direct Opposition",
+    "fen": "8/4k3/8/8/4PK2/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Keep your king in front of the enemy pawn and deny the attacking king entry to the key squares (d6, e6, f6). Take direct opposition whenever the attacking king tries to advance.",
+    "hintText": "Step onto e6 (or take direct opposition with Kf6) to blockade e5 and prevent White's king from seizing the key squares.",
+    "keySquares": [
+      "e6",
+      "f6",
+      "e5"
+    ]
+  },
+  {
+    "id": "pawn_key_square_only_move",
+    "category": "Pawn Endgames",
+    "title": "Outflanking to the 5th Rank",
+    "fen": "8/1k6/8/8/1K6/1P6/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Never push a pawn when your king can step onto the key squares two ranks ahead of it. Pushing too early lets the defender take the opposition.",
+    "hintText": "Play Kb5! Pushing b4 or moving sideways allows Black to take the opposition and draw.",
+    "keySquares": [
+      "a5",
+      "b5",
+      "c5"
+    ]
+  },
+  {
+    "id": "pawn_reti_square",
+    "category": "Pawn Endgames",
+    "title": "Reti's Study: Square of the Pawn",
+    "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "DRAW",
+    "principle": "When your king appears outside the square of an enemy passed pawn, combine chasing the pawn with supporting your own passer on the diagonal.",
+    "hintText": "Walk diagonally with Kg7-Kf6! You simultaneously enter the h-pawn's square and threaten to escort c6.",
+    "keySquares": [
+      "g7",
+      "f6",
+      "e5"
+    ]
+  },
+  {
+    "id": "pawn_breakthrough",
+    "category": "Pawn Endgames",
+    "title": "Three vs. Three Pawn Breakthrough",
+    "fen": "8/5ppp/8/5PPP/8/8/1k6/4K3 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When three pawns face three unmoved pawns with the defending king far away, sacrifice the central candidate to create an unstoppable passed pawn.",
+    "hintText": "Push g6! Whichever pawn Black captures with, push the opposite flank pawn next to break through.",
+    "keySquares": [
+      "g6",
+      "f6",
+      "h6"
+    ]
+  },
+  {
+    "id": "pawn_outside_passer",
+    "category": "Pawn Endgames",
+    "title": "Outside Passed Pawn Deflection",
+    "fen": "8/8/1p1p2p1/4kp2/PP6/4KP2/6P1/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Use a 2-on-1 wing majority to create an outside passed pawn, lure the enemy king away from the center, and invade the opposite wing.",
+    "hintText": "Create a passed a-pawn with a5! Once Black's king chases it, invade the kingside.",
+    "keySquares": [
+      "a5",
+      "a6",
+      "f4"
+    ]
+  },
+  {
+    "id": "pawn_protected_passer",
+    "category": "Pawn Endgames",
+    "title": "Protected Passed Pawn Invasion",
+    "fen": "8/p2k1ppp/8/2P5/3P4/8/4K1PP/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "A protected passed pawn ties down the defending king indefinitely, freeing your king to maneuver and invade on the opposite wing or support a central pawn advance.",
+    "hintText": "Centralize with Kd3 and Kc4, push d5 to drive Black's king back, then invade on either wing (e.g., Kb4-a5 or Ke5).",
+    "keySquares": [
+      "c4",
+      "d5",
+      "b4"
+    ]
+  },
+  {
+    "id": "rook_lucena",
+    "category": "Rook Endgames",
+    "title": "Lucena Position: Building the Bridge",
+    "fen": "4K3/2k1P3/8/8/8/8/5r2/3R4 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "With your king in front of a 7th-rank pawn, drive the enemy king one file further away if possible, then place your rook on the 4th rank so it can shield your king from vertical checks ('building a bridge').",
+    "hintText": "Play Rc1+ to push Black's king away, then place your rook on the 4th rank (Rc4 or Rd4) to build a bridge and shield your king from checks.",
+    "keySquares": [
+      "c4",
+      "d4",
+      "e4"
+    ]
+  },
+  {
+    "id": "rook_philidor",
+    "category": "Rook Endgames",
+    "title": "Philidor Defense: 6th Rank Cutoff",
+    "fen": "8/4k3/8/4P3/4K3/8/r7/3R4 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Keep your king in front of the pawn and place your rook on your 3rd (White's 6th) rank to prevent the enemy king from crossing. Only drop behind when the pawn advances.",
+    "hintText": "Move your rook to a6! Keep it on the 6th rank until White plays e6, then switch to the 1st rank (Ra1) for checks from behind.",
+    "keySquares": [
+      "a6",
+      "e7",
+      "a1"
+    ]
+  },
+  {
+    "id": "rook_behind_passer",
+    "category": "Rook Endgames",
+    "title": "Active Rook Behind Passed Pawn",
+    "fen": "8/5ppk/P6p/8/8/3R2P1/5PKP/1r6 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Tarrasch's Rule: rooks belong behind passed pawns—yours and your opponent's. Supporting from behind gains freedom as the pawn advances.",
+    "hintText": "Place your rook behind the passed pawn with Ra3 before pushing a7! Pushing a7 immediately lets Black's rook get behind it.",
+    "keySquares": [
+      "a3",
+      "a7",
+      "b7"
+    ]
+  },
+  {
+    "id": "rook_vancura",
+    "category": "Rook Endgames",
+    "title": "Vancura Defense: Side Checks",
+    "fen": "R7/6k1/P7/8/3K4/8/5r2/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Against a rook pawn on the 6th rank with the attacking rook trapped in front on a8, attack the pawn laterally from the 6th rank so the attacking king cannot shelter without allowing checks or dropping the pawn.",
+    "hintText": "Play Rf6! Attacking a6 from the side prevents White's king from crossing the 6th rank; if a7 is played, drop behind with Ra6 (meeting Rh8 with Kxh8), and meet Kb6-a7 with Rf6+ and Rf7+.",
+    "keySquares": [
+      "f6",
+      "a6",
+      "f7"
+    ]
+  },
+  {
+    "id": "rook_vs_pawn",
+    "category": "Rook Endgames",
+    "title": "Rook vs. Passed Pawn Race",
+    "fen": "8/8/7K/2k5/2p5/8/8/R7 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When your king is far from an advancing pawn, bring your king toward the pawn without wasting tempi on aimless rook moves, using checks only when they force the enemy king into a worse square.",
+    "hintText": "Bring your king rapidly toward the pawn with Kg5-Kf4-Ke3! Only play Rd1+ once Black steps to d4.",
+    "keySquares": [
+      "g5",
+      "f4",
+      "e3"
+    ]
+  },
+  {
+    "id": "rook_king_ahead",
+    "category": "Rook Endgames",
+    "title": "King Leading the Passed Pawn",
+    "fen": "4k3/8/8/4P3/4K3/8/1r6/3R4 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Before pushing a passed pawn in a rook endgame, march your king in front of it while the enemy king is cut off on the back rank.",
+    "hintText": "Advance your king with Kf5 and Ke6 instead of pushing e6 prematurely. Keep Black's king passive.",
+    "keySquares": [
+      "f5",
+      "e6",
+      "d6"
+    ]
+  },
+  {
+    "id": "rook_3v2_same_wing",
+    "category": "Rook Endgames",
+    "title": "3 vs. 2 Same Wing Defense",
+    "fen": "8/6pk/7p/8/r4P2/6P1/7P/2R3K1 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Down a pawn on one wing (3 vs. 2), avoid rook trades, activate your rook on the 2nd rank to cut off the enemy king, and keep your pawns compact.",
+    "hintText": "Play Ra2 to cut off White's king on the 1st rank, avoid trading rooks, and keep your pawns compact on g7/h6.",
+    "keySquares": [
+      "a2",
+      "g6",
+      "f5"
+    ]
+  },
+  {
+    "id": "minor_bishop_vs_knight",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bishop Dominance on Open Board",
+    "fen": "1n6/pk3p1p/6p1/P7/2K2P2/4B1P1/7P/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "With pawns on both wings and open diagonals, a bishop outclasses a knight. Fix enemy pawns on your bishop's color and invade with your king.",
+    "hintText": "Keep pressure on a7 and penetrate with your king via b5 or d5 while Black's knight is tied down.",
+    "keySquares": [
+      "b5",
+      "a7",
+      "d5"
+    ]
+  },
+  {
+    "id": "minor_opposite_bishops_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Opposite-Colored Bishops Fortress",
+    "fen": "8/3k4/8/3P1P2/2B1K2b/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Opposite-colored bishop endgames often draw even two pawns down if your king and bishop blockade the squares of your bishop's color in front of the pawns.",
+    "hintText": "Set up the dark-square blockade with Bf6 and Kd6! White's light-squared bishop can never dislodge your king.",
+    "keySquares": [
+      "d6",
+      "f6",
+      "e5"
+    ]
+  },
+  {
+    "id": "queen_vs_pawn_win",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Center Pawn on 7th",
+    "fen": "8/8/6K1/8/6Q1/8/4p3/3k4 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Against a center or knight pawn on the 7th rank, use queen checks to force the enemy king onto the promotion square, gaining a free tempo to bring your king closer.",
+    "hintText": "Give checks (like Qd4+) to force Black's king onto e1, then step your king closer whenever the promotion square is blocked.",
+    "keySquares": [
+      "e1",
+      "d3",
+      "f3"
+    ]
+  },
+  {
+    "id": "queen_vs_bishop_pawn_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Bishop Pawn Stalemate Trick",
+    "fen": "8/8/8/4K3/1Q6/8/2p5/1k6 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "With a bishop pawn (c- or f-pawn) on the 7th rank, retreat your king into the corner square so capturing the pawn produces stalemate.",
+    "hintText": "Play Ka1! Do not step to c1—hiding in the corner makes Qxc2 stalemate after Qb3+.",
+    "keySquares": [
+      "a1",
+      "b1",
+      "c2"
+    ]
+  },
+  {
+    "id": "basic_rook_mate",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Basic Checkmate: King & Rook",
+    "fen": "8/8/8/4k3/8/8/8/R3K3 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Shrink the box! Use your rook to cut off the enemy king along ranks or files, bring your king up to take opposition, and deliver mate on the edge.",
+    "hintText": "Cut off the Black king with Ra4 or centralize with Ke2, then steadily squeeze the king toward a rank or file edge.",
+    "keySquares": [
+      "d4",
+      "e3",
+      "e2"
+    ]
+  },
+  {
+    "id": "basic_two_bishops_mate",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Basic Checkmate: Two Bishops",
+    "fen": "8/8/8/4k3/8/8/8/2B1KB2 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Place both bishops side by side in front of your king to slice across the board, drive the lone king to an edge, and herd it into a corner.",
+    "hintText": "Centralize your king (Ke2-Kf3) and coordinate both bishops on adjacent diagonals to push Black's king to the edge.",
+    "keySquares": [
+      "e2",
+      "d3",
+      "e3"
+    ]
+  },
+  {
+    "id": "mate_two_bishops_corner",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Two Bishops: Corner Checkmate",
+    "fen": "7k/8/5K2/3BB3/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When driving a lone king into a corner with two bishops, watch for stalemate traps and leave the defender a flight square until you deliver check with the opposite-colored bishop.",
+    "hintText": "Avoid stalemate with Kg6! Play Bf7 (or Be4) to give Black's king breathing room, then coordinate both bishops to deliver mate on g8 or h8.",
+    "keySquares": [
+      "f7",
+      "g6",
+      "d6"
+    ]
+  },
+  {
+    "id": "mate_bishop_knight_w",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bishop & Knight: W-Maneuver",
+    "fen": "7k/8/5K2/6N1/2B5/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Checkmate with bishop and knight is only possible in a corner of the bishop's color. Force the king out of the wrong corner and use the knight's W-maneuver to herd it to the right corner.",
+    "hintText": "Start with Nf7+ to drive Black out of the wrong corner (h8), then coordinate your knight and light-squared bishop (Bd5-c6) to herd the king toward a8.",
+    "keySquares": [
+      "f7",
+      "d5",
+      "c6"
+    ]
+  },
+  {
+    "id": "mate_queen_vs_rook_philidor",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Rook: Philidor Position",
+    "fen": "3k4/2r5/8/3KQ3/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In Queen vs. Rook, advance your king to the 6th rank to reach Philidor's position, then use queen checks and diagonal forks to separate the rook from its king.",
+    "hintText": "Step up with Kd6 (or Qf6+) to seize the 6th rank, then use queen checks to force the rook away from its king.",
+    "keySquares": [
+      "d6",
+      "f6",
+      "b5"
+    ]
+  },
+  {
+    "id": "mate_rook_vs_knight_trap",
+    "category": "Rook Endgames",
+    "title": "Rook vs. Knight: Corner Trap",
+    "fen": "kn6/8/1K6/3R4/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "A lone knight trapped in the corner with its king loses when you separate them or force the knight onto a vulnerable edge square—just be careful not to stalemate with a pin.",
+    "hintText": "Avoid stalemate with Rd8! Play Kc7 (or Ra5+) to force the knight out of the corner and win it.",
+    "keySquares": [
+      "c7",
+      "a5",
+      "d8"
+    ]
+  },
+  {
+    "id": "mate_rook_vs_bishop_wrong_corner",
+    "category": "Rook Endgames",
+    "title": "Rook vs. Bishop: Safe Corner Defense",
+    "fen": "7k/2R5/5K2/8/8/8/6b1/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "In Rook vs. Bishop, retreat your king to the corner of the opposite color to your bishop. Your bishop can then interpose on back-rank or edge checks without getting trapped.",
+    "hintText": "Keep your light-squared bishop on a safe diagonal (such as Be4 or Bd5) to meet Rc8+ with ...Kh7, and avoid ...Kg8 when Rg7+ forks your king and bishop.",
+    "keySquares": [
+      "e4",
+      "d5",
+      "h7"
+    ]
+  },
+  {
+    "id": "mate_rook_vs_bishop_winning_corner",
+    "category": "Rook Endgames",
+    "title": "Rook vs. Bishop: Losing Corner",
+    "fen": "5b1k/R7/5K2/8/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When the defending king is trapped in a corner of the same color as its bishop, back-rank pins and tempo moves win the bishop or force checkmate.",
+    "hintText": "Black's king is in the losing corner (same color as its dark-squared bishop). Play Rb7 or Rd7 to threaten back-rank pins and drive the bishop off f8.",
+    "keySquares": [
+      "b7",
+      "d7",
+      "f8"
+    ]
+  },
+  {
+    "id": "mate_queen_vs_knight",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Knight",
+    "fen": "8/8/4nk2/8/4K3/3Q4/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Restrict the knight's jumps from a safe central square, avoid knight forks on your king and queen, and push the defending king to the edge.",
+    "hintText": "Centralize your queen with Qd6 or Qd5 to tie down the knight and drive Black's king toward the edge.",
+    "keySquares": [
+      "d6",
+      "d5",
+      "f5"
+    ]
+  },
+  {
+    "id": "mate_two_rooks_rolling",
+    "category": "Rook Endgames",
+    "title": "Two Rooks: Rolling Mate",
+    "fen": "8/8/8/8/4k3/8/R7/4K2R w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Use your two rooks in a ladder (lawnmower) pattern, alternating checks rank by rank to drive the enemy king to the edge without letting it attack an undefended rook.",
+    "hintText": "Give alternating checks with Ra4+ and Rh4+ (or Re2+) to push Black's king steadily toward the 8th rank.",
+    "keySquares": [
+      "a4",
+      "h4",
+      "e2"
+    ]
+  },
+  {
+    "id": "pawn_outflanking_triangulation",
+    "category": "Pawn Endgames",
+    "title": "Outflanking to Break the Blockade",
+    "fen": "8/8/3k4/2pP4/2P5/3K4/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When a passed pawn is blockaded, use your king to outflank on the opposite side of the pawn, threatening to invade behind the enemy king and win the blockading pawn.",
+    "hintText": "Outflank on the kingside with Ke4! Moving to c3 lets Black counterattack c4 with ...Ke5.",
+    "keySquares": [
+      "e4",
+      "f5",
+      "e5"
+    ]
+  },
+  {
+    "id": "pawn_corresponding_squares",
+    "category": "Pawn Endgames",
+    "title": "Corresponding Squares Defense",
+    "fen": "8/2k5/p2p4/P2P4/2K5/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "In locked pawn endgames, identify the corresponding squares for your king so you can mirror the attacker's king and deny entry into your camp.",
+    "hintText": "Step to d7 (or b7) to keep your king flexible and mirror White's king, preventing White from invading via c5 or f5.",
+    "keySquares": [
+      "d7",
+      "c7",
+      "e7"
+    ]
+  },
+  {
+    "id": "pawn_bahrs_rule",
+    "category": "Pawn Endgames",
+    "title": "Bahr's Rule: Deflection Diagonal",
+    "fen": "8/1k6/8/6p1/1P4P1/1K6/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "With a blocked pair of pawns and an extra passed pawn, Bahr's rule shows that when your passed pawn is ahead of the critical diagonal from the enemy pawn, advancing it deflects the defending king in time to win the other wing.",
+    "hintText": "Advance your king with Kc4 and Kd5 or push b5! Your b-pawn is ahead of the g5-c1 diagonal, so distracting Black's king wins g5.",
+    "keySquares": [
+      "c4",
+      "d5",
+      "b5"
+    ]
+  },
+  {
+    "id": "pawn_wing_breakthrough_3v3",
+    "category": "Pawn Endgames",
+    "title": "Queenside 3 vs. 3 Breakthrough",
+    "fen": "8/ppp5/8/PPP5/8/6k1/8/4K3 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "With three 5th-rank pawns facing three unmoved pawns and the defending king far away, sacrifice the central pawn first to create an unstoppable outside passed pawn.",
+    "hintText": "Push b6! Whichever pawn Black captures with, push the opposite flank pawn (c6 or a6) to break through.",
+    "keySquares": [
+      "b6",
+      "a6",
+      "c6"
+    ]
+  },
+  {
+    "id": "pawn_wing_breakthrough_2v2",
+    "category": "Pawn Endgames",
+    "title": "2 vs. 2 Pawn Breakthrough",
+    "fen": "8/pp6/8/P1P5/8/3k4/8/4K3 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In a 2-on-2 breakthrough against a chasing king, sacrifice the pawn closer to the enemy king's path so the surviving passed pawn is as far away as possible.",
+    "hintText": "Push a6! Pushing c6 first lets Black's king catch the a-pawn via ...Kc4-b5, whereas a6 forces ...bxa6 and c6 promotes.",
+    "keySquares": [
+      "a6",
+      "c6",
+      "c7"
+    ]
+  },
+  {
+    "id": "pawn_trebuchet",
+    "category": "Pawn Endgames",
+    "title": "Trebuchet: Mutual Zugzwang",
+    "fen": "8/8/8/3Kp3/4Pk2/8/8/8 b - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In the Trebuchet mutual zugzwang, two pawns block each other while each king attacks the opponent's pawn. Whoever has to move must abandon their pawn and lose.",
+    "hintText": "Black is in zugzwang and must step away from e5. Capture e5 with Kxe5 and escort your e-pawn to promotion.",
+    "keySquares": [
+      "e5",
+      "e6",
+      "d6"
+    ]
+  },
+  {
+    "id": "pawn_fox_in_henhouse",
+    "category": "Pawn Endgames",
+    "title": "Fox in the Henhouse",
+    "fen": "8/5p1p/6p1/5K2/1kP5/1P6/P7/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When your king penetrates behind an enemy pawn chain while the defending king is busy on the other wing, sweep up the pawns from the base and promote.",
+    "hintText": "Invade with Kf6! Capture f7, g6, and h7 before Black's king can return or counterattack the queenside.",
+    "keySquares": [
+      "f6",
+      "f7",
+      "g6"
+    ]
+  },
+  {
+    "id": "pawn_shoulder_blocking",
+    "category": "Pawn Endgames",
+    "title": "Shoulder-Blocking the Defending King",
+    "fen": "8/8/8/3k4/8/2K5/1P6/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Use your king to physically shoulder the enemy king away from the path of your passed pawn, claiming the key squares ahead of it.",
+    "hintText": "Play Kb4! Shouldering Black's king away from c5 and b5 lets your king reach a5 and b5 ahead of the b-pawn.",
+    "keySquares": [
+      "b4",
+      "a5",
+      "b5"
+    ]
+  },
+  {
+    "id": "pawn_protected_vs_outside",
+    "category": "Pawn Endgames",
+    "title": "Protected Passer vs. Wing Majority",
+    "fen": "8/1p2k2p/p7/3P4/3KP3/8/7P/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When your central protected passed pawn is already supported by your king, advance the supporting pawn to create two connected passed pawns and outrun an enemy wing majority.",
+    "hintText": "Push e5! Your connected central passers and active king on d4/c5 will overpower Black's queenside pawns.",
+    "keySquares": [
+      "e5",
+      "c5",
+      "d6"
+    ]
+  },
+  {
+    "id": "pawn_distant_opposition",
+    "category": "Pawn Endgames",
+    "title": "Distant Opposition",
+    "fen": "8/4k3/8/8/8/4P3/8/4K3 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When kings face each other from afar on the same file, take distant opposition (an odd number of squares between kings, or an even total distance) so you will hold direct opposition when they meet.",
+    "hintText": "Play Ke2! Taking distant opposition ensures that when Black steps forward, you can claim direct opposition and advance ahead of your pawn.",
+    "keySquares": [
+      "e2",
+      "e3",
+      "d5"
+    ]
+  },
+  {
+    "id": "pawn_race_check_tempo",
+    "category": "Pawn Endgames",
+    "title": "Pawn Race with Check Tempo",
+    "fen": "7k/8/P7/8/8/6p1/8/2K5 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In a pawn race, promoting with check or controlling the opponent's promotion diagonal can win a crucial tempo and decide the game.",
+    "hintText": "Push a7! Even though Black's g-pawn is on the 3rd rank, a8=Q+ comes with check and wins the g2-pawn.",
+    "keySquares": [
+      "a7",
+      "a8",
+      "g2"
+    ]
+  },
+  {
+    "id": "pawn_reserve_tempi",
+    "category": "Pawn Endgames",
+    "title": "Reserve Tempi in King & Pawn",
+    "fen": "8/4k3/4p2p/4P3/4K3/8/7P/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Unmoved pawns on their starting square hold reserve tempi (1- or 2-square pushes) that can be saved to pass the move and create zugzwang once the kings face off.",
+    "hintText": "Outflank toward the queenside with Kd4 and Kc5, keeping your h2-pawn's reserve moves (h3/h4) to put Black in zugzwang if needed.",
+    "keySquares": [
+      "d4",
+      "c5",
+      "h3"
+    ]
+  },
+  {
+    "id": "rook_long_vs_short_side",
+    "category": "Rook Endgames",
+    "title": "Short-Side King & Long-Side Checks",
+    "fen": "8/2R3k1/3K4/4P3/8/8/8/r7 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "When defending Rook + Pawn vs. Rook, place your king on the short side of the pawn (the wing with fewer files) and your rook on the long side so side checks have maximum checking distance.",
+    "hintText": "Check from the long side with Ra6+ (or keep your king on g7/f8) so White's king can never find shelter.",
+    "keySquares": [
+      "a6",
+      "f8",
+      "g8"
+    ]
+  },
+  {
+    "id": "rook_fh_pawns_win",
+    "category": "Rook Endgames",
+    "title": "Rook + f- & h-Pawns: Winning Setup",
+    "fen": "8/5k2/8/5P2/5K1P/8/r7/3R4 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In Rook + f- and h-pawns vs. Rook, when your king is active and not trapped in front of the h-pawn, advance your king and push the pawns together to create decisive threats.",
+    "hintText": "Advance your king with Kg5 (or cut Black off with Rd7+ first) to support f5-f6 and h4-h5.",
+    "keySquares": [
+      "g5",
+      "h6",
+      "d7"
+    ]
+  },
+  {
+    "id": "rook_fh_pawns_draw",
+    "category": "Rook Endgames",
+    "title": "Rook + f- & h-Pawns: Drawn Fortress",
+    "fen": "6k1/1R6/5P1K/7P/8/8/8/r7 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "When the attacking king is stuck in front of its h-pawn on h6 and your king blockades g8, attack the f6-pawn from behind to prevent White from untangling.",
+    "hintText": "Play Rf1! Attacking f6 ties White down—meet Kg6 with ...Rg1+, Rb8+ with ...Kf7, and f7+ with ...Rxf7.",
+    "keySquares": [
+      "f1",
+      "g1",
+      "f7"
+    ]
+  },
+  {
+    "id": "rook_ab_pawns_win",
+    "category": "Rook Endgames",
+    "title": "Rook + Connected a- & b-Pawns",
+    "fen": "k7/2R5/8/K7/PP6/8/8/7r w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Two connected passed pawns on the wing supported by an active king and rook easily overpower a lone rook—watch out only for stalemate or perpetual checks.",
+    "hintText": "Step up with Ka6 (threatening Rc8#) or push b5, advancing your connected pawns together.",
+    "keySquares": [
+      "a6",
+      "b6",
+      "b5"
+    ]
+  },
+  {
+    "id": "rook_bishop_pawn_short_side_draw",
+    "category": "Rook Endgames",
+    "title": "Rook + Bishop Pawn: Short-Side Draw",
+    "fen": "k7/2R5/3K4/2P5/8/8/8/5r2 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Against a bishop pawn (c- or f-pawn), keep your king on the short side (only two files wide) and check with your rook from the long side to force a draw.",
+    "hintText": "Give side checks from the long side with Rf6+ and keep your king on the short side (a8/b8).",
+    "keySquares": [
+      "f6",
+      "b8",
+      "a8"
+    ]
+  },
+  {
+    "id": "rook_vs_two_connected_6th",
+    "category": "Rook Endgames",
+    "title": "Two Connected Pawns on 6th vs. Rook",
+    "fen": "6k1/8/5PP1/5K2/8/8/8/r7 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Two connected passed pawns on the 6th rank supported by their king defeat a lone rook, even if the enemy rook is behind them.",
+    "hintText": "Push f7+! Then march your king to e6-d7 (or f6) to support the promotion.",
+    "keySquares": [
+      "f7",
+      "g7",
+      "e6"
+    ]
+  },
+  {
+    "id": "rook_vs_two_connected_5th",
+    "category": "Rook Endgames",
+    "title": "Rook vs. Two Connected Pawns on 5th",
+    "fen": "8/8/8/1k3pp1/8/2K5/8/R7 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "A rook defeats two connected passed pawns on the 5th rank when the enemy king is far away and your king can approach to help blockade or capture them.",
+    "hintText": "Bring your king toward the pawns with Kd4 (or attack f5 with Rf1) before they reach the 6th rank.",
+    "keySquares": [
+      "d4",
+      "e5",
+      "f1"
+    ]
+  },
+  {
+    "id": "rook_4v3_same_side",
+    "category": "Rook Endgames",
+    "title": "4 vs. 3 Same-Side Rook Defense",
+    "fen": "r7/5pkp/6p1/8/4P3/5PP1/6KP/2R5 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Down a pawn in a 4 vs. 3 same-side rook endgame, keep your rook active, avoid creating pawn holes, and trade pawns when White advances.",
+    "hintText": "Activate your rook with Ra2+ or centralize your king with Kf6, keeping your kingside pawns compact.",
+    "keySquares": [
+      "a2",
+      "f6",
+      "h5"
+    ]
+  },
+  {
+    "id": "rook_tarrasch_behind_enemy_passer",
+    "category": "Rook Endgames",
+    "title": "Tarrasch's Rule: Behind the Enemy Passer",
+    "fen": "8/5ppk/7p/P7/R7/5PKP/8/1r6 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Tarrasch's Rule applies defensively too: place your rook behind the opponent's passed pawn so your rook gains mobility as the pawn advances.",
+    "hintText": "Swing your rook behind the a-pawn with Rb8-Ra8 (or Rb5) rather than defending passively in front of it.",
+    "keySquares": [
+      "a8",
+      "b8",
+      "a6"
+    ]
+  },
+  {
+    "id": "rook_active_vs_passive_3v2",
+    "category": "Rook Endgames",
+    "title": "Active Rook vs. Passive Rook (3 vs. 2)",
+    "fen": "r4k2/3R2pp/8/8/5KPP/5P2/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In a 3 vs. 2 same-wing rook endgame, cutting off the enemy king on the back rank with an active rook on the 7th lets your king and pawns break through.",
+    "hintText": "Keep Black's king cut off with Rd7, push your kingside pawns (h5, g5), and advance your king toward f5/e6.",
+    "keySquares": [
+      "h5",
+      "g5",
+      "e7"
+    ]
+  },
+  {
+    "id": "rook_cutoff_two_files",
+    "category": "Rook Endgames",
+    "title": "Cutting Off the King by Two Files",
+    "fen": "8/5k2/8/1P6/1K6/8/7r/R7 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Before pushing a passed pawn with your king, use your rook to cut off the enemy king by at least two files so it cannot reach the pawn so it cannot reach the pawn.",
+    "hintText": "Cut off Black's king on the d- or e-file with Rd4 or Re1 before advancing b6 and your king.",
+    "keySquares": [
+      "d4",
+      "e1",
+      "b6"
+    ]
+  },
+  {
+    "id": "minor_centurini_position",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Centurini Position: Same-Colored Bishops",
+    "fen": "4k3/6b1/3KP3/8/5B2/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In the Centurini position (Bishop + pawn vs. same-colored Bishop), avoid trading bishops and maneuver your bishop onto the long diagonal controlling the promotion-adjacent square to deflect the defender's bishop.",
+    "hintText": "Do not trade bishops with Be5! Play Bg5 or Kc7 to maneuver your bishop onto the a3-f8 diagonal (via f6-d4) and deflect Black's bishop from e7.",
+    "keySquares": [
+      "g5",
+      "c7",
+      "e7"
+    ]
+  },
+  {
+    "id": "minor_opposite_bishops_connected",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Opposite Bishops: Connected Pawns Draw",
+    "fen": "8/4k3/8/4PP2/3B4/4Kb2/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "With opposite-colored bishops, two connected passed pawns are usually held if your king and bishop blockade the squares of your bishop's color in front of them.",
+    "hintText": "Attack f5 with Bg4 or set up a light-square blockade with ...Ke6/Ke8 and ...Bf5/Bg4 so White's pawns cannot advance together.",
+    "keySquares": [
+      "g4",
+      "e6",
+      "f5"
+    ]
+  },
+  {
+    "id": "minor_opposite_bishops_separated_win",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Opposite Bishops: Separated Pawns Win",
+    "fen": "8/3k1b2/8/1P3P2/3BK3/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Opposite-colored bishop endgames with two passed pawns separated by two or more files are generally winning because the defending king and bishop cannot blockade both wings.",
+    "hintText": "With pawns separated by three files (b5 and f5), advance your king with Ke5 (or push b6) to overload Black's king and bishop.",
+    "keySquares": [
+      "e5",
+      "b6",
+      "f6"
+    ]
+  },
+  {
+    "id": "minor_two_knights_troitsky_win",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Two Knights vs. Pawn: Troitsky Line Win",
+    "fen": "8/7k/p4K2/4NN2/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Two knights can force checkmate against a pawn if the pawn is behind the Troitsky line: blockade the pawn with one knight, drive the enemy king to the corner, and release the pawn only to avoid stalemate.",
+    "hintText": "Black's a6-pawn is safely behind the Troitsky line. Herd Black's king toward the corner with Nf7 and Kg5 while keeping one knight ready to blockade a4/a5.",
+    "keySquares": [
+      "f7",
+      "g5",
+      "a4"
+    ]
+  },
+  {
+    "id": "minor_two_knights_stalemate_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Two Knights vs. Pawn: Stalemate Draw",
+    "fen": "7k/8/5K2/4N3/8/p7/3N4/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "When your pawn has crossed the Troitsky line (far advanced on the 2nd or 3rd rank), pushing it ties down a knight and leaves your king with stalemate defenses.",
+    "hintText": "Push your a-pawn to a2 (past the Troitsky line) to tie down a White knight, then shuttle your king between g8, h7, and h8.",
+    "keySquares": [
+      "a2",
+      "g8",
+      "h7"
+    ]
+  },
+  {
+    "id": "minor_bishop_wrong_rook_pawn_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bishop + Wrong Rook Pawn Fortress",
+    "fen": "7k/8/6KP/5B2/8/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "A bishop and rook pawn cannot win if the defending king reaches the promotion corner and the bishop does not control that corner's color.",
+    "hintText": "White's light-squared bishop cannot control the dark h8-corner. Shuttle your king between g8 and h8 to force stalemate or a draw.",
+    "keySquares": [
+      "g8",
+      "h8",
+      "h7"
+    ]
+  },
+  {
+    "id": "minor_knight_vs_rook_pawn_6th",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Knight vs. Rook Pawn on 6th: Fortress",
+    "fen": "8/K7/P2n2k1/8/8/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "A lone knight can hold a draw against a 6th-rank rook pawn even with its king far away by controlling the square in front of the pawn and threatening forks.",
+    "hintText": "Use your knight on b5, c8, and d6 (starting with Nb5+ or Nc8+) to control a7 and fork White's king if the pawn advances.",
+    "keySquares": [
+      "b5",
+      "c8",
+      "d6"
+    ]
+  },
+  {
+    "id": "minor_knight_vs_rook_pawn_7th",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Knight vs. Rook Pawn on 7th Rank",
+    "fen": "8/P1k5/8/1K6/2n5/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Against a rook pawn on the 7th rank, use your king to blockade the corner square or sacrifice your knight for the pawn if your king can reach the corner.",
+    "hintText": "Play Kb7! Stepping toward the corner stops the a7-pawn and trades into a drawn king-and-king endgame after Kxc4 Kxa7.",
+    "keySquares": [
+      "b7",
+      "a7",
+      "c4"
+    ]
+  },
+  {
+    "id": "minor_bishop_vs_three_pawns",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bishop vs. Three Connected Pawns",
+    "fen": "8/8/8/4k3/2ppp3/8/2BK4/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "DRAW",
+    "principle": "A bishop and king can hold three connected pawns by blockading them on squares of the bishop's color and attacking the pawn chain from behind.",
+    "hintText": "Use your bishop and king to blockade the pawns on light squares (e.g., Ba4-b5 or Bd1-e2) and attack them from behind.",
+    "keySquares": [
+      "a4",
+      "b5",
+      "e2"
+    ]
+  },
+  {
+    "id": "minor_two_bishops_vs_knight",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Two Bishops vs. Knight on Open Board",
+    "fen": "8/1p3p1p/2n3p1/p3k3/P4P2/1P1BB1P1/4K2P/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "With pawns on both wings and open diagonals, the bishop pair outclasses a knight by controlling both color complexes and restricting the knight's outposts.",
+    "hintText": "Activate both bishops with Bc4+ and Bc5+ (or centralize with Kf3) to target Black's weak pawns on both wings.",
+    "keySquares": [
+      "c4",
+      "c5",
+      "f3"
+    ]
+  },
+  {
+    "id": "minor_good_knight_vs_bad_bishop",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Good Knight vs. Bad French Bishop",
+    "fen": "8/3bk2p/p1p1p3/3pP3/1P1N1P2/P2K2P1/7P/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When the opponent's pawns are fixed on the same color as their bishop, place your knight on the opposite color and invade with your king.",
+    "hintText": "Black's light-squared bishop is hemmed in by its pawns. Reroute your knight to c5 (via Nb3) and march your king into c5 or d4.",
+    "keySquares": [
+      "b3",
+      "c5",
+      "d4"
+    ]
+  },
+  {
+    "id": "minor_bad_bishop_zugzwang",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bad Bishop Zugzwang & Trade",
+    "fen": "8/3bk3/5p2/p2p1P2/P2P1K2/3B4/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Against a bad bishop tied to defending weak pawns on its own color, offer a bishop trade that either creates a winning outside passed pawn or lets your king invade.",
+    "hintText": "Play Bb5! Black's bad light-squared bishop is overloaded—trading bishops creates a winning passed b-pawn or lets your king invade via Kg4-h5.",
+    "keySquares": [
+      "b5",
+      "d7",
+      "c6"
+    ]
+  },
+  {
+    "id": "minor_knight_fork_deflection",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Knight Fork Deflection",
+    "fen": "8/1nk5/8/P3K3/3N4/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Use knight checks and fork threats to deflect the defending king away from blockading or capturing your passed pawn.",
+    "hintText": "Do not push a6 immediately (allowing ...Kb6). Play Nb5+ first to deflect Black's king, then advance a6.",
+    "keySquares": [
+      "b5",
+      "a6",
+      "d4"
+    ]
+  },
+  {
+    "id": "minor_bishop_trapping_knight_rim",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Bishop Dominating a Knight on the Rim",
+    "fen": "8/8/3k4/7n/2PP4/2B2K2/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "A bishop placed two squares away along the same rank or file from a knight on the edge takes away all four of the knight's moves, trapping it for the king to capture.",
+    "hintText": "Play Be5+! A bishop on e5 dominates a knight on h5 completely (covering f6, g7, f4, and g3), letting your king capture it with Kg4.",
+    "keySquares": [
+      "e5",
+      "g4",
+      "h5"
+    ]
+  },
+  {
+    "id": "minor_domination_trap_rook",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Domination: Bishop & Knight Trap a Rook",
+    "fen": "kr6/8/2K5/P2B4/2N5/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Coordinated minor pieces with an active king and passed pawn can dominate an enemy rook on the edge, forcing material gain or checkmate.",
+    "hintText": "Play Nb6+! If Black captures on b6, axb6 wins easily; if ...Ka7, follow with Kc7 or Nd7 to trap the rook.",
+    "keySquares": [
+      "b6",
+      "c7",
+      "d7"
+    ]
+  },
+  {
+    "id": "minor_domination_trap_queen",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Domination: Minor Pieces Pin the Queen",
+    "fen": "7k/6q1/8/3N4/3P1B2/8/8/6K1 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Even a queen can be dominated by minor pieces when her king is exposed on the edge and a protected bishop can pin her to the king.",
+    "hintText": "Play Be5! Supported by the d4-pawn, your bishop pins Black's queen to the h8-king and wins material.",
+    "keySquares": [
+      "e5",
+      "g7",
+      "d4"
+    ]
+  },
+  {
+    "id": "queen_pawn_perpetual_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen + Pawn vs. Queen: Perpetual & Stalemate",
+    "fen": "6k1/8/6PK/8/8/4Q3/8/q7 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "In Queen + Pawn vs. Queen, an exposed attacking king often allows the defender to force perpetual check or a stalemate sacrifice.",
+    "hintText": "Give check with Qh8+ and follow up with ...Qf6+ or ...Qh6+—if White captures, it is stalemate; otherwise you win g6 or check forever.",
+    "keySquares": [
+      "h8",
+      "f6",
+      "h6"
+    ]
+  },
+  {
+    "id": "queen_pawn_crosscheck_win",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen + Pawn vs. Queen: Cross-Check Trade",
+    "fen": "7k/8/5PK1/8/4Q3/8/q7/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In Queen + Pawn vs. Queen, look for checks that force a queen trade into a winning king-and-pawn endgame.",
+    "hintText": "Play Qe8+! Black is forced to block with ...Qg8+, letting you trade queens and win the pawn endgame with f7+.",
+    "keySquares": [
+      "e8",
+      "g8",
+      "f7"
+    ]
+  },
+  {
+    "id": "queen_vs_two_connected_6th",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Two Connected Pawns on 6th",
+    "fen": "Q7/8/8/8/1k6/1pp5/4K3/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "A queen defeats two connected passed pawns on the 6th rank when your king is close enough to blockade them while the queen checks from behind.",
+    "hintText": "Blockade the pawns with your king (Kd3-c2) while using queen checks (Qb8+/Qa7+) to drive Black's king away.",
+    "keySquares": [
+      "d3",
+      "c2",
+      "b8"
+    ]
+  },
+  {
+    "id": "queen_vs_rook_pawn_7th_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Rook Pawn on 7th: Stalemate",
+    "fen": "8/8/8/3K4/1Q6/8/p7/1k6 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Against a queen, a rook pawn on the 7th rank supported by its king draws if the attacking king is too far away, because capturing the pawn or blocking the corner produces stalemate.",
+    "hintText": "Retreat your king into the corner with Ka1! White cannot capture a2 without stalemating you, and your king is too close for White's king to approach.",
+    "keySquares": [
+      "a1",
+      "b1",
+      "a2"
+    ]
+  },
+  {
+    "id": "queen_vs_f_pawn_stalemate_draw",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. f-Pawn Stalemate Trick",
+    "fen": "8/8/8/3K4/6Q1/8/5p2/6k1 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "With an f- or c-pawn on the 7th rank, hide your king in the corner square so that capturing the pawn creates stalemate.",
+    "hintText": "Play Kh1! Hiding in the corner makes Qxf2 stalemate after Qg3+, whereas stepping to f1 allows White's king to approach.",
+    "keySquares": [
+      "h1",
+      "g1",
+      "f2"
+    ]
+  },
+  {
+    "id": "queen_vs_knight_pawn_7th_win",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Queen vs. Knight Pawn on 7th Rank",
+    "fen": "8/8/8/3K4/4Q3/8/1p6/k7 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Unlike rook or bishop pawns, a knight pawn (b- or g-pawn) on the 7th rank has no stalemate refuge in the corner—use queen checks to force the king onto the promotion square and walk your king closer.",
+    "hintText": "Use queen checks (Qd4 or Qa4+) to force Black's king onto b1, gaining tempi to bring your king to c4 and b3.",
+    "keySquares": [
+      "b1",
+      "c4",
+      "b3"
+    ]
+  },
+  {
+    "id": "rook_bishop_vs_rook_philidor",
+    "category": "Rook Endgames",
+    "title": "Rook + Bishop vs. Rook: Philidor Position",
+    "fen": "3k4/8/1R1K4/3B4/8/8/2r5/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "In Philidor's Rook + Bishop vs. Rook position, pin the defending king to the back rank and force the defending rook onto a passive square where checks and bishop maneuvers break through.",
+    "hintText": "Drive Black's rook to c8 with Rb8+, then play Rb7 to set up Rd7+ or Be6-f5 mating threats.",
+    "keySquares": [
+      "b8",
+      "b7",
+      "d7"
+    ]
+  },
+  {
+    "id": "rook_knight_vs_rook_cochrane",
+    "category": "Rook Endgames",
+    "title": "Rook + Knight vs. Rook: Cochrane Defense",
+    "fen": "2rk4/R7/3K4/4N3/8/8/8/8 b - - 0 1",
+    "userWhite": false,
+    "goal": "DRAW",
+    "principle": "Rook + Knight vs. Rook is a theoretical draw. Keep your king away from the edge when possible, stay out of knight forks, and keep your rook active.",
+    "hintText": "Play Ke8 (or Rb8) to stay out of knight forks and avoid back-rank mates.",
+    "keySquares": [
+      "e8",
+      "f8",
+      "b8"
+    ]
+  },
+  {
+    "id": "study_lasker_rook_ladder",
+    "category": "Rook Endgames",
+    "title": "Lasker's Rook-Pawn Ladder Maneuver",
+    "fen": "8/8/1K6/2P5/8/8/1r6/k1R5 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When vertical rook checks harass your king in front of a passed pawn, walk your king down toward the checking rook in a staircase (ladder) until the checks run out.",
+    "hintText": "Walk your king down the board in a ladder (Ka5-Kb4-Kc3) to escape the vertical rook checks and escort the c-pawn.",
+    "keySquares": [
+      "a5",
+      "b4",
+      "c3"
+    ]
+  },
+  {
+    "id": "study_reti_mirrored_chase",
+    "category": "Pawn Endgames",
+    "title": "Reti's Diagonal King Chase",
+    "fen": "K7/8/5P1k/p7/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "DRAW",
+    "principle": "A king moves as fast diagonally as orthogonally. Walk diagonally to pursue two goals at once: entering the enemy pawn's square and supporting your own passed pawn.",
+    "hintText": "March diagonally with Kb7-Kc6-Kd5! You simultaneously enter the a-pawn's square and threaten to support f6.",
+    "keySquares": [
+      "b7",
+      "c6",
+      "d5"
+    ]
+  },
+  {
+    "id": "study_barbier_saavedra",
+    "category": "Rook Endgames",
+    "title": "Barbier-Saavedra: Rook Underpromotion",
+    "fen": "8/2P5/1K6/3r4/8/8/8/k7 b - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Against desperate stalemate sacrifices in pawn-vs-rook races, underpromoting to a rook can deliver mate threats while sidestepping stalemate.",
+    "hintText": "Walk your king down to c2 to dodge rook checks, then underpromote with c8=R! to threaten Ra8# and avoid the ...Rc4+ stalemate trap.",
+    "keySquares": [
+      "b5",
+      "c2",
+      "c8"
+    ]
+  },
+  {
+    "id": "study_greco_stalemate",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Greco's Stalemate Sacrifice",
+    "fen": "8/8/8/8/3q4/1p6/1R6/K1k5 w - - 0 1",
+    "userWhite": true,
+    "goal": "DRAW",
+    "principle": "When your king is boxed in with no pawn moves, sacrificing your last active piece with check can force stalemate.",
+    "hintText": "Sacrifice your rook with Rb1+ followed by Rc1+ (and Rd1+ if Black declines)—capturing the rook in any way produces stalemate!",
+    "keySquares": [
+      "b1",
+      "c1",
+      "d1"
+    ]
+  },
+  {
+    "id": "study_wotawa_deflection",
+    "category": "Rook Endgames",
+    "title": "Wotawa-Style Rook Deflection",
+    "fen": "3k4/R7/PK6/8/8/8/8/1r6 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Use tactical rook interpositions on the 7th rank to force a winning rook trade or clear the promotion path for a 6th-rank rook pawn.",
+    "hintText": "Play Rb7! Trading rooks on b7 lets your king step to b7 and escort the a-pawn, while moving the rook away allows a7.",
+    "keySquares": [
+      "b7",
+      "a7",
+      "a8"
+    ]
+  },
+  {
+    "id": "study_troitsky_bishop_sacrifice",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Troitsky Study: Avoiding Wrong-Bishop Draw",
+    "fen": "6k1/7p/6P1/5B2/8/8/5K2/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Before capturing an enemy rook pawn, check whether it leaves you with a wrong-colored bishop! Keeping the pawn on the board can build a mating net.",
+    "hintText": "Do not capture on h7 (allowing ...Kh8 into a wrong-colored bishop draw)! Play Be6+! to force ...Kh8 and deliver g7#.",
+    "keySquares": [
+      "e6",
+      "g7",
+      "h8"
+    ]
+  },
+  {
+    "id": "study_platoff_fork",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Platoff Study: Knight Fork & Promotion",
+    "fen": "7k/8/6PK/5N2/8/8/1r6/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "Combine a 7th-rank pawn check with a knight check to strip away the defending king's remaining flight squares and force promotion.",
+    "hintText": "Push g7+ to force Black's king to g8, then play Ne7+! Because g7 covers h8, Black's king must step away and g8=Q+ promotes.",
+    "keySquares": [
+      "g7",
+      "e7",
+      "g8"
+    ]
+  },
+  {
+    "id": "study_kasparian_domination",
+    "category": "Minor Piece & Queen Endgames",
+    "title": "Kasparian Study: Rook Domination",
+    "fen": "5r1k/8/5NK1/5B1P/8/8/8/8 w - - 0 1",
+    "userWhite": true,
+    "goal": "WIN",
+    "principle": "When an enemy rook tries to sacrifice itself to reach a wrong-colored bishop draw, use knight and bishop coordination to dominate the rook and prevent the sacrifice.",
+    "hintText": "Do not push h6 (allowing ...Rxf6+ into a wrong-colored bishop draw)! Play Nd7! to dominate Black's rook and weave a trapping net.",
+    "keySquares": [
+      "d7",
+      "e5",
+      "h6"
+    ]
+  }
+]

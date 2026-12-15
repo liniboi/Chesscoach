@@ -1,0 +1,77 @@
+{
+ "id": "london-system",
+ "name": "London System",
+ "eco": "D02",
+ "color": "white",
+ "intro": "1. d4 and 2. Bf4 - the London System. You play White, developing the dark-squared bishop outside the pawn chain before setting up e3, Nbd2, c3, and Bd3.",
+ "lines": [
+  {
+   "name": "Classical London: ...Nf6 & ...e6",
+   "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Nbd2",
+   "notes": {
+    "1.d4": "d4 opens London System (White repertoire) toward Classical London: ...Nf6 & ...e6.",
+    "1...d5": "d5 responds in London System, shaping the Classical London: ...Nf6 & ...e6.",
+    "2.Bf4": "Bf4 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "3.e3": "e3 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "3...e6": "e6 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "4.Nf3": "Nf3 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "4...Bd6": "Bd6 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "5.Bg3": "Bg3 develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "5...O-O": "O-O develops and contests key squares in the Classical London: ...Nf6 & ...e6.",
+    "6.Nbd2": "Nbd2 develops and contests key squares in the Classical London: ...Nf6 & ...e6."
+   }
+  },
+  {
+   "name": "London vs. ...c5 Counter",
+   "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. c3 Qb6 5. Qb3 c4 6. Qc2",
+   "notes": {
+    "1.d4": "d4 opens London System (White repertoire) toward London vs. ...c5 Counter.",
+    "1...d5": "d5 responds in London System, shaping the London vs. ...c5 Counter.",
+    "2.Bf4": "Bf4 develops and contests key squares in the London vs. ...c5 Counter.",
+    "2...c5": "c5 develops and contests key squares in the London vs. ...c5 Counter.",
+    "3.e3": "e3 develops and contests key squares in the London vs. ...c5 Counter.",
+    "3...Nc6": "Nc6 develops and contests key squares in the London vs. ...c5 Counter.",
+    "4.c3": "c3 develops and contests key squares in the London vs. ...c5 Counter.",
+    "4...Qb6": "Qb6 develops and contests key squares in the London vs. ...c5 Counter.",
+    "5.Qb3": "Qb3 develops and contests key squares in the London vs. ...c5 Counter.",
+    "5...c4": "c4 develops and contests key squares in the London vs. ...c5 Counter.",
+    "6.Qc2": "Qc2 develops and contests key squares in the London vs. ...c5 Counter."
+   }
+  },
+  {
+   "name": "London vs. King's Indian Setup",
+   "pgn": "1. d4 Nf6 2. Bf4 g6 3. Nc3 Bg7 4. e3 O-O 5. Nf3 d6 6. Be2",
+   "notes": {
+    "1.d4": "d4 opens London System (White repertoire) toward London vs. King's Indian Setup.",
+    "1...Nf6": "Nf6 responds in London System, shaping the London vs. King's Indian Setup.",
+    "2.Bf4": "Bf4 develops and contests key squares in the London vs. King's Indian Setup.",
+    "2...g6": "g6 develops and contests key squares in the London vs. King's Indian Setup.",
+    "3.Nc3": "Nc3 develops and contests key squares in the London vs. King's Indian Setup.",
+    "3...Bg7": "Bg7 develops and contests key squares in the London vs. King's Indian Setup.",
+    "4.e3": "e3 develops and contests key squares in the London vs. King's Indian Setup.",
+    "4...O-O": "O-O develops and contests key squares in the London vs. King's Indian Setup.",
+    "5.Nf3": "Nf3 develops and contests key squares in the London vs. King's Indian Setup.",
+    "5...d6": "d6 develops and contests key squares in the London vs. King's Indian Setup.",
+    "6.Be2": "Be2 develops and contests key squares in the London vs. King's Indian Setup."
+   }
+  },
+  {
+   "name": "London vs. ...Bf5 Setup",
+   "pgn": "1. d4 d5 2. Bf4 Bf5 3. e3 e6 4. Nf3 Nf6 5. Nbd2 Nbd7 6. Be2",
+   "notes": {
+    "1.d4": "d4 opens London System (White repertoire) toward London vs. ...Bf5 Setup.",
+    "1...d5": "d5 responds in London System, shaping the London vs. ...Bf5 Setup.",
+    "2.Bf4": "Bf4 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "2...Bf5": "Bf5 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "3.e3": "e3 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "3...e6": "e6 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "4.Nf3": "Nf3 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "4...Nf6": "Nf6 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "5.Nbd2": "Nbd2 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "5...Nbd7": "Nbd7 develops and contests key squares in the London vs. ...Bf5 Setup.",
+    "6.Be2": "Be2 develops and contests key squares in the London vs. ...Bf5 Setup."
+   }
+  }
+ ]
+}

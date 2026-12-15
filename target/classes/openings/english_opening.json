@@ -1,0 +1,93 @@
+{
+ "id": "english-opening",
+ "name": "English Opening",
+ "eco": "A10-A39",
+ "color": "white",
+ "intro": "1. c4 - the English Opening. You play White, controlling d5 from the flank and building flexible kingside or queenside structures.",
+ "lines": [
+  {
+   "name": "Reversed Sicilian: 1...e5",
+   "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4 5. Bg2 O-O 6. O-O",
+   "notes": {
+    "1.c4": "c4 opens English Opening (White repertoire) toward Reversed Sicilian: 1...e5.",
+    "1...e5": "e5 responds in English Opening, shaping the Reversed Sicilian: 1...e5.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "3.Nf3": "Nf3 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "3...Nc6": "Nc6 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "4.g3": "g3 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "4...Bb4": "Bb4 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "5.Bg2": "Bg2 develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "5...O-O": "O-O develops and contests key squares in the Reversed Sicilian: 1...e5.",
+    "6.O-O": "O-O develops and contests key squares in the Reversed Sicilian: 1...e5."
+   }
+  },
+  {
+   "name": "Symmetrical English",
+   "pgn": "1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 Nf6 6. O-O O-O",
+   "notes": {
+    "1.c4": "c4 opens English Opening (White repertoire) toward Symmetrical English.",
+    "1...c5": "c5 responds in English Opening, shaping the Symmetrical English.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Symmetrical English.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Symmetrical English.",
+    "3.g3": "g3 develops and contests key squares in the Symmetrical English.",
+    "3...g6": "g6 develops and contests key squares in the Symmetrical English.",
+    "4.Bg2": "Bg2 develops and contests key squares in the Symmetrical English.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Symmetrical English.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Symmetrical English.",
+    "5...Nf6": "Nf6 develops and contests key squares in the Symmetrical English.",
+    "6.O-O": "O-O develops and contests key squares in the Symmetrical English.",
+    "6...O-O": "O-O develops and contests key squares in the Symmetrical English."
+   }
+  },
+  {
+   "name": "Anglo-Indian: 1...Nf6",
+   "pgn": "1. c4 Nf6 2. Nc3 g6 3. e4 d6 4. d4 Bg7 5. Nf3 O-O",
+   "notes": {
+    "1.c4": "c4 opens English Opening (White repertoire) toward Anglo-Indian: 1...Nf6.",
+    "1...Nf6": "Nf6 responds in English Opening, shaping the Anglo-Indian: 1...Nf6.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "2...g6": "g6 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "3.e4": "e4 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "3...d6": "d6 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "4.d4": "d4 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Anglo-Indian: 1...Nf6.",
+    "5...O-O": "O-O develops and contests key squares in the Anglo-Indian: 1...Nf6."
+   }
+  },
+  {
+   "name": "Botvinnik System",
+   "pgn": "1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e4 d6 6. Nge2",
+   "notes": {
+    "1.c4": "c4 opens English Opening (White repertoire) toward Botvinnik System.",
+    "1...e5": "e5 responds in English Opening, shaping the Botvinnik System.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Botvinnik System.",
+    "2...Nc6": "Nc6 develops and contests key squares in the Botvinnik System.",
+    "3.g3": "g3 develops and contests key squares in the Botvinnik System.",
+    "3...g6": "g6 develops and contests key squares in the Botvinnik System.",
+    "4.Bg2": "Bg2 develops and contests key squares in the Botvinnik System.",
+    "4...Bg7": "Bg7 develops and contests key squares in the Botvinnik System.",
+    "5.e4": "e4 develops and contests key squares in the Botvinnik System.",
+    "5...d6": "d6 develops and contests key squares in the Botvinnik System.",
+    "6.Nge2": "Nge2 develops and contests key squares in the Botvinnik System."
+   }
+  },
+  {
+   "name": "Four Knights English",
+   "pgn": "1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5",
+   "notes": {
+    "1.c4": "c4 opens English Opening (White repertoire) toward Four Knights English.",
+    "1...e5": "e5 responds in English Opening, shaping the Four Knights English.",
+    "2.Nc3": "Nc3 develops and contests key squares in the Four Knights English.",
+    "2...Nf6": "Nf6 develops and contests key squares in the Four Knights English.",
+    "3.Nf3": "Nf3 develops and contests key squares in the Four Knights English.",
+    "3...Nc6": "Nc6 develops and contests key squares in the Four Knights English.",
+    "4.g3": "g3 develops and contests key squares in the Four Knights English.",
+    "4...d5": "d5 develops and contests key squares in the Four Knights English.",
+    "5.cxd5": "cxd5 develops and contests key squares in the Four Knights English.",
+    "5...Nxd5": "Nxd5 develops and contests key squares in the Four Knights English."
+   }
+  }
+ ]
+}

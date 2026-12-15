@@ -1,0 +1,56 @@
+{
+ "id": "scandinavian-defense",
+ "name": "Scandinavian Defense",
+ "eco": "B01",
+ "color": "black",
+ "intro": "1. e4 d5 - the Scandinavian Defense. You play Black, challenging White's e4 pawn immediately and steering into clear, direct plans.",
+ "lines": [
+  {
+   "name": "Main Line: 2...Qa5",
+   "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bf5",
+   "notes": {
+    "1.e4": "e4 opens Scandinavian Defense (Black repertoire) toward Main Line: 2...Qa5.",
+    "1...d5": "d5 responds in Scandinavian Defense, shaping the Main Line: 2...Qa5.",
+    "2.exd5": "exd5 develops and contests key squares in the Main Line: 2...Qa5.",
+    "2...Qxd5": "Qxd5 develops and contests key squares in the Main Line: 2...Qa5.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Main Line: 2...Qa5.",
+    "3...Qa5": "Qa5 develops and contests key squares in the Main Line: 2...Qa5.",
+    "4.d4": "d4 develops and contests key squares in the Main Line: 2...Qa5.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Main Line: 2...Qa5.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Main Line: 2...Qa5.",
+    "5...Bf5": "Bf5 develops and contests key squares in the Main Line: 2...Qa5."
+   }
+  },
+  {
+   "name": "2...Nf6 Line",
+   "pgn": "1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. c4 Nb6 5. Nf3 g6",
+   "notes": {
+    "1.e4": "e4 opens Scandinavian Defense (Black repertoire) toward 2...Nf6 Line.",
+    "1...d5": "d5 responds in Scandinavian Defense, shaping the 2...Nf6 Line.",
+    "2.exd5": "exd5 develops and contests key squares in the 2...Nf6 Line.",
+    "2...Nf6": "Nf6 develops and contests key squares in the 2...Nf6 Line.",
+    "3.d4": "d4 develops and contests key squares in the 2...Nf6 Line.",
+    "3...Nxd5": "Nxd5 develops and contests key squares in the 2...Nf6 Line.",
+    "4.c4": "c4 develops and contests key squares in the 2...Nf6 Line.",
+    "4...Nb6": "Nb6 develops and contests key squares in the 2...Nf6 Line.",
+    "5.Nf3": "Nf3 develops and contests key squares in the 2...Nf6 Line.",
+    "5...g6": "g6 develops and contests key squares in the 2...Nf6 Line."
+   }
+  },
+  {
+   "name": "Mieses-Kotrc: 2...Qd6",
+   "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3",
+   "notes": {
+    "1.e4": "e4 opens Scandinavian Defense (Black repertoire) toward Mieses-Kotrc: 2...Qd6.",
+    "1...d5": "d5 responds in Scandinavian Defense, shaping the Mieses-Kotrc: 2...Qd6.",
+    "2.exd5": "exd5 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "2...Qxd5": "Qxd5 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "3.Nc3": "Nc3 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "3...Qd6": "Qd6 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "4.d4": "d4 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "4...Nf6": "Nf6 develops and contests key squares in the Mieses-Kotrc: 2...Qd6.",
+    "5.Nf3": "Nf3 develops and contests key squares in the Mieses-Kotrc: 2...Qd6."
+   }
+  }
+ ]
+}
